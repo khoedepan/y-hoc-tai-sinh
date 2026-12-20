@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>An Happy | Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy</title>
-<meta name="description" content="Chủ động chăm sóc sức khỏe thuận tự nhiên: dưỡng sinh cân bằng âm dương, Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy hỗ trợ thải độc, phục hồi tế bào. Trần Thị Thúy An đồng hành, Lương y Nguyễn Ngọc Sáng cố vấn chuyên môn.">
+<meta name="description" content="Chăm sóc chuyển hóa cho phụ nữ tuổi chuyển giao, theo dõi bằng đo chỉ số sức khỏe định kỳ. Dưỡng sinh cân bằng âm dương, Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy. Trần Thị Thúy An đồng hành, Lương y Nguyễn Ngọc Sáng cố vấn chuyên môn.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --nen:#FBF8F1; --nen2:#F3EEE2; --la:#E7EEDF;
-  --xanh:#3F6E34; --xanh-dam:#22401D; --chu:#2B2A26; --chu-nhat:#5E5B52;
-  --mat-ong:#C38534; --dat:#9A5B2E; --vien:#E2DACB;
-  --bo:18px;
+  --nen:#FDF8F5; --nen2:#F7ECE6; --hong-nhat:#FBEFF0; --la:#E9F0E2;
+  --xanh:#3F6E34; --xanh-dam:#22401D; --chu:#2E2B28; --chu-nhat:#615A55;
+  --hong:#B0475F; --hong-vien:#EBCBCF; --mat-ong:#C38534; --vien:#EEDFD8;
+  --bo:20px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -21,75 +21,104 @@ body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--nen);col
 img{max-width:100%;display:block}
 a{color:var(--xanh)}
 h1,h2,h3,h4{font-family:"Lora","Times New Roman","Noto Serif",serif;color:var(--xanh-dam);line-height:1.3}
-h2{font-size:clamp(1.65rem,4vw,2.4rem);margin-bottom:.6rem}
-h3{font-size:1.25rem;margin-bottom:.4rem}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:.6rem}
+h3{font-size:1.2rem;margin-bottom:.4rem}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.nhan{display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dat);font-weight:600;margin-bottom:.6rem}
-.dan{color:var(--chu-nhat);max-width:720px;font-size:1.05rem}
+section{padding:70px 0}
+.nhan{display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--hong);font-weight:600;margin-bottom:.5rem}
+.dan{color:var(--chu-nhat);max-width:680px;font-size:1.05rem}
 .giua{text-align:center}.giua .dan{margin:0 auto}
+.viet-tay{font-family:"Dancing Script","Segoe Script",cursive;font-weight:700}
+/* ngắt dòng hài hòa: không để chữ lẻ loi cuối dòng */
+h1,h2,h3,h4,blockquote,cite,summary,.dan,.theo-doi,.khung,.cau,.nhan,figcaption,.ghi,.luu-y,.sp b,.sp i,.icon-buoc span,.dau-hieu p{text-wrap:balance}
+p,li,td{text-wrap:pretty}
+
+/* biểu tượng tròn */
+.tron-icon{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;background:#fff;border:2px solid var(--xanh);flex-shrink:0}
+.tron-icon.hong{border-color:var(--hong-vien);background:var(--hong-nhat)}
 
 /* đầu trang */
-header{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
+header{position:sticky;top:0;z-index:50;background:rgba(253,248,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
 .dau{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .dau img{height:34px;width:auto}
 .dau nav{display:flex;gap:22px;font-size:.92rem}
 .dau nav a{text-decoration:none;color:var(--chu);font-weight:500}
-.dau nav a:hover{color:var(--xanh)}
+.dau nav a:hover{color:var(--hong)}
 .nut{display:inline-block;background:var(--xanh);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.97rem;transition:.2s;border:2px solid var(--xanh)}
 .nut:hover{background:var(--xanh-dam);border-color:var(--xanh-dam)}
 .nut.vien{background:transparent;color:var(--xanh)}
 .nut.vien:hover{background:var(--xanh);color:#fff}
+.nut.hong{background:var(--hong);border-color:var(--hong)}
+.nut.hong:hover{background:#8E3349;border-color:#8E3349}
 .nut.nho{padding:8px 16px;font-size:.88rem}
 
 /* hero */
-.hero{padding:56px 0 64px;background:radial-gradient(1200px 500px at 85% 10%,#E5EDDC 0,transparent 60%),var(--nen)}
-.hero .luoi{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(2.1rem,5.4vw,3.5rem);margin-bottom:1rem}
-.hero h1 em{color:var(--xanh);font-style:italic}
-.hero .dan{font-size:1.12rem;margin-bottom:1.6rem}
-.hero .cac-nut{display:flex;flex-wrap:wrap;gap:12px}
-.anh-an{position:relative}
-.anh-an img{border-radius:220px 220px 24px 24px;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 20px 50px rgba(34,64,29,.18)}
-.the-ten{position:absolute;left:-22px;bottom:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.1);font-size:.88rem;max-width:250px}
-.the-ten b{display:block;font-family:"Lora","Times New Roman",serif;color:var(--xanh-dam);font-size:1.02rem}
-.ba-tu{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.ba-tu span{background:var(--la);color:var(--xanh-dam);padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:500}
+.hero{padding:40px 0 0;background:var(--nen2);overflow:hidden}
+.hero .luoi{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;align-items:end}
+.hero .anh img{width:100%;max-width:520px;margin:0 auto}
+.hero .chu{padding-bottom:50px;text-align:center}
+.hero .ten{white-space:nowrap;font-size:clamp(2rem,4.4vw,3.3rem);color:var(--xanh-dam);line-height:1.1}
+.hero .bi-danh{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--hong);font-weight:600;font-size:1.2rem;margin:.2rem 0 1rem}
+.hero .bi-danh::before,.hero .bi-danh::after{content:"";height:1px;width:70px;background:var(--hong-vien)}
+.hero h1{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,3.4vw,2.3rem);letter-spacing:.01em;line-height:1.2}
+.hero h1 small{display:block;font-size:.62em;color:var(--xanh);font-weight:600;margin-top:.3rem}
+.hero .theo-doi{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--hong);margin:.7rem 0 1rem}
+.hero .khung{border:1.5px solid var(--hong-vien);border-radius:22px;padding:12px 18px;font-weight:600;font-size:.95rem;color:var(--chu);max-width:520px;margin:0 auto 1.4rem;background:rgba(255,255,255,.45)}
+.icon-buoc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:560px;margin:0 auto 1.6rem}
+.icon-buoc div{display:flex;flex-direction:column;align-items:center;gap:8px}
+.icon-buoc span{font-size:.86rem;line-height:1.35;color:var(--chu)}
+.hero .cac-nut{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.bang-hong{background:#F2DCDD;border-top:1px solid var(--hong-vien)}
+.bang-hong .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px}
+.bang-hong .cau{font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--xanh-dam)}
+.bang-hong .lien-he{text-align:center;border-left:1px solid var(--hong-vien)}
+.bang-hong .lien-he a{text-decoration:none;color:var(--hong);font-weight:700;font-size:1.35rem;display:block;line-height:1.3}
+.bang-hong .lien-he small{font-size:.82rem;color:var(--chu-nhat)}
+
+/* dấu hiệu */
+.dau-hieu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.dau-hieu div{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:20px;display:flex;gap:14px;align-items:center}
+.dau-hieu p{font-weight:600;color:var(--xanh-dam);line-height:1.4}
+.dau-hieu p small{display:block;font-weight:400;color:var(--chu-nhat);font-size:.88rem;margin-top:2px}
+.ket-dau-hieu{margin-top:24px;background:var(--la);border-radius:var(--bo);padding:18px 22px;text-align:center;font-size:1.02rem;color:var(--xanh-dam)}
 
 /* trích dẫn */
-.trich{background:var(--xanh-dam);color:#F3EEE2;padding:56px 0}
-.trich blockquote{font-family:"Lora","Times New Roman",serif;font-size:clamp(1.25rem,3vw,1.75rem);font-style:italic;max-width:860px;margin:0 auto;text-align:center;line-height:1.55}
+.trich{background:var(--xanh-dam);color:#F3EEE2;padding:52px 0}
+.trich blockquote{font-family:"Lora","Times New Roman",serif;font-size:clamp(1.2rem,3vw,1.65rem);font-style:italic;max-width:820px;margin:0 auto;text-align:center;line-height:1.55}
 .trich cite{display:block;text-align:center;margin-top:14px;font-style:normal;font-size:.92rem;color:#C9D7BE}
 
 /* hai con đường */
-.hai{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
-.o{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:30px}
-.o .so{font-family:"Lora","Times New Roman",serif;font-size:.9rem;color:var(--mat-ong);font-weight:700;letter-spacing:.08em}
-.o ul{margin:.6rem 0 0 1.1rem}.o li{margin:.25rem 0}
+.hai{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:32px}
+.o{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:28px}
+.o .dau-o{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.o .so{font-size:.78rem;color:var(--hong);font-weight:700;letter-spacing:.1em;display:block}
+.o h3{margin:0}
+.o ul{margin:.4rem 0 0 1.1rem}.o li{margin:.25rem 0}
 .o.dam{background:var(--la);border-color:#D3DFC8}
 
 /* 4 trụ */
-.bon{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
-.tru{background:#fff;border-radius:var(--bo);padding:24px;border-top:4px solid var(--xanh)}
-.tru:nth-child(2){border-color:var(--mat-ong)}.tru:nth-child(3){border-color:#6E8FA8}.tru:nth-child(4){border-color:var(--dat)}
-.tru p{font-size:.95rem;color:var(--chu-nhat)}
-.tru ul{font-size:.93rem;margin:.5rem 0 0 1rem;color:var(--chu)}
+.nen-kem{background:var(--nen2)}
+.bon{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
+.tru{background:#fff;border-radius:var(--bo);padding:24px;text-align:center}
+.tru .tron-icon{margin:0 auto 12px}
+.tru ul{list-style:none;font-size:.93rem;color:var(--chu-nhat)}
+.tru li{padding:6px 0;border-top:1px dashed var(--vien)}
+.tru li:first-child{border-top:0}
 
 /* nhịp ngày */
-.nen-kem{background:var(--nen2)}
-.nhip{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.moc{background:#fff;border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
-.moc .gio{font-family:"Lora","Times New Roman",serif;font-weight:700;color:var(--xanh);min-width:76px;font-size:1.02rem}
-.moc p{font-size:.93rem}
-.ghi{font-size:.85rem;color:var(--chu-nhat);margin-top:16px}
-
+.nhip{margin-top:30px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.moc{background:#fff;border:1px solid var(--vien);border-radius:16px;padding:16px;text-align:center}
+.moc .bt{font-size:1.6rem;display:block}
+.moc .gio{font-family:"Lora","Times New Roman",serif;font-weight:700;color:var(--hong);display:block;margin:2px 0}
+.moc p{font-size:.92rem;line-height:1.45}
+.ghi{font-size:.84rem;color:var(--chu-nhat);margin-top:16px}
 /* bài viết */
 .bai-luoi{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
 details.bai{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:24px 26px;transition:.2s}
 details.bai[open]{grid-column:1/-1;box-shadow:0 12px 34px rgba(34,64,29,.08)}
 details.bai summary{list-style:none;cursor:pointer}
 details.bai summary::-webkit-details-marker{display:none}
-details.bai summary .loai{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dat);font-weight:600}
+details.bai summary .loai{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--hong);font-weight:600}
 details.bai summary h3{margin:.3rem 0}
 details.bai summary p{color:var(--chu-nhat);font-size:.95rem}
 details.bai summary .doc{display:inline-block;margin-top:.6rem;color:var(--xanh);font-weight:600;font-size:.92rem}
@@ -110,13 +139,13 @@ th{background:var(--la);color:var(--xanh-dam);font-weight:600}
 /* sản phẩm */
 .nhom-sp{margin-top:40px}
 .nhom-sp h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.nhom-sp h3 small{font-family:"Be Vietnam Pro";font-weight:500;font-size:.9rem;color:var(--chu-nhat)}
+.nhom-sp h3 small{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-weight:500;font-size:.9rem;color:var(--chu-nhat)}
 .sp-luoi{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px}
 .sp{background:#fff;border-radius:var(--bo);overflow:hidden;border:1px solid var(--vien);display:flex;flex-direction:column}
 .sp img{aspect-ratio:1/1;object-fit:cover;background:#EEE}
 .sp div{padding:14px 16px 18px}
 .sp b{font-family:"Lora","Times New Roman",serif;color:var(--xanh-dam);font-size:1.05rem;display:block}
-.sp i{font-size:.85rem;color:var(--dat);display:block;margin:.1rem 0 .4rem}
+.sp i{font-size:.85rem;color:var(--hong);display:block;margin:.1rem 0 .4rem}
 .sp p{font-size:.88rem;color:var(--chu-nhat);line-height:1.55}
 .cam-ket{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
 .cam-ket div{background:var(--la);border-radius:14px;padding:18px}
@@ -140,7 +169,7 @@ th{background:var(--la);color:var(--xanh-dam);font-weight:600}
 .thay{margin-top:56px;background:#fff;border-radius:24px;padding:36px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;border:1px solid var(--vien)}
 .thay .tron{width:150px;height:150px;border-radius:50%;background:linear-gradient(135deg,var(--xanh),var(--xanh-dam));color:#F3EEE2;display:grid;place-items:center;font-family:"Lora","Times New Roman",serif;font-size:2.6rem;text-align:center}
 .thay .anh-thay{width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:center 12%;background:#fff;border:4px solid var(--la);box-shadow:0 10px 26px rgba(34,64,29,.15)}
-.thay .tron small{display:block;font-size:.7rem;font-family:"Be Vietnam Pro";opacity:.8;margin-top:-30px}
+.thay .tron small{display:block;font-size:.7rem;font-family:"Be Vietnam Pro",system-ui,sans-serif;opacity:.8;margin-top:-30px}
 .thay ul{margin:.5rem 0 0 1.1rem}
 .nen-tang{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
 .nen-tang div{background:var(--nen2);border-radius:14px;padding:16px;font-size:.92rem}
@@ -180,32 +209,78 @@ footer .chan{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer img{height:30px;width:auto;margin-bottom:8px}
 .zalo-noi{position:fixed;right:16px;bottom:16px;z-index:60;box-shadow:0 10px 26px rgba(0,0,0,.22)}
 
+/* thêm: bài viết có biểu tượng, ảnh minh họa */
+details.bai summary .dong-dau{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45rem}
+.noi-dung img.minh-hoa{border-radius:14px;border:1px solid var(--vien);margin:.6rem 0 1rem;max-width:560px;width:100%}
+/* thêm: ảnh thảo dược */
+.anh-bang{border-radius:24px;overflow:hidden;margin-top:28px;position:relative}
+.anh-bang img{width:100%;max-height:420px;object-fit:cover;object-position:center 60%}
+.anh-bang span{position:absolute;left:20px;bottom:18px;background:rgba(255,255,255,.92);border-radius:999px;padding:8px 18px;font-weight:600;color:var(--xanh-dam);font-size:.95rem}
+/* thêm: lộ trình có biểu tượng */
+.buoc{text-align:center;padding-top:30px}
+.buoc .tron-icon{margin:0 auto 10px}
+/* thêm: về An */
+.ve-an .loi{font-family:"Dancing Script","Segoe Script",cursive;font-size:1.55rem;color:var(--hong);line-height:1.35;margin:.4rem 0 .8rem}
+.moc-an{list-style:none;margin:.8rem 0}
+.moc-an li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--vien)}
+.moc-an li span{font-size:1.3rem;line-height:1.3}
+.chung-chi{grid-template-columns:1fr 1fr 1fr}
+.dt h3{display:flex;gap:10px;align-items:center}
+.dt h3 i{font-style:normal;font-size:1.5rem}
+
 @media (max-width:960px){
   .dau nav{display:none}
   .hero .luoi,.ve-an{grid-template-columns:1fr}
-  .anh-an{max-width:380px;margin:0 auto}
-  .the-ten{left:8px}
-  .bon,.lo-trinh,.cach-lam{grid-template-columns:1fr 1fr}
+  .hero{padding-top:28px}
+  .hero .chu{padding-bottom:10px;order:1}
+  .hero .anh{order:2}
+  .hero .anh img{max-width:380px}
+  .bang-hong .wrap{grid-template-columns:1fr 1fr;text-align:center}
+  .bang-hong .cau{grid-column:1/-1}
+  .bang-hong .lien-he:first-of-type{border-left:0}
+  .bon,.lo-trinh,.cach-lam,.nhip{grid-template-columns:1fr 1fr}
   .sp-luoi{grid-template-columns:1fr 1fr}
-  .nhip,.doi-tac,.cam-ket,.nen-tang{grid-template-columns:1fr}
+  .dau-hieu{grid-template-columns:1fr 1fr}
+  .doi-tac,.cam-ket,.nen-tang{grid-template-columns:1fr}
   .thay{grid-template-columns:1fr;text-align:left}
+  .thay .anh-thay{justify-self:center}
+  .ve-an img.chan-dung{max-width:340px;width:100%;margin:0 auto}
+  .chung-chi{max-width:560px;margin-left:auto;margin-right:auto}
 }
 @media (max-width:640px){
-  section{padding:54px 0}
-  .hai,.bai-luoi,.bon,.lo-trinh,.cach-lam,.kieng{grid-template-columns:1fr}
+  section{padding:52px 0}
+  .hai,.bai-luoi,.lo-trinh,.cach-lam,.kieng,.dau-hieu{grid-template-columns:1fr}
+  .bon{grid-template-columns:1fr 1fr;gap:12px}
+  .tru{padding:18px 14px}
+  .nhip{gap:10px}
+  .moc{padding:12px 10px}
+  .icon-buoc{gap:6px}
+  .icon-buoc .tron-icon{width:54px;height:54px;font-size:1.45rem}
+  .icon-buoc span{font-size:.78rem}
   .nguyen-tac ul{columns:1}
   .o,.thay{padding:22px}
   .dau .nut.nho{display:none}
+  .sp-luoi{gap:12px}
+  .sp div{padding:12px 12px 14px}
+  .sp b{font-size:1rem}
+  .sp i{font-size:.8rem}
+  .sp p{font-size:.84rem;line-height:1.5}
+  .nhom-sp h3 small{display:block;font-size:.82rem}
+  .chung-chi{grid-template-columns:1fr 1fr}
+  .chung-chi figure:last-child{grid-column:1/-1}
+  .bang-hong .wrap{grid-template-columns:1fr}
+  .bang-hong .lien-he{border-left:0}
+  .anh-bang span{font-size:.82rem;left:12px;bottom:12px}
 }
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap dau">
     <a href="#dau"><img src="anh/logo-amhapy-ngang.png" alt="AmHapy"></a>
     <nav>
-      <a href="#triet-ly">Triết lý</a>
+      <a href="#dau-hieu">Tuổi chuyển giao</a>
       <a href="#loi-song">Lối sống</a>
       <a href="#bai-viet">Bài viết</a>
       <a href="#thao-duoc">Thảo dược AmHapy</a>
@@ -219,20 +294,51 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 <!-- HERO -->
 <section class="hero" id="dau">
   <div class="wrap luoi">
-    <div>
-      <span class="nhan">Y học tái sinh · Y học dinh dưỡng · Thảo dược Việt</span>
-      <h1>Phòng bệnh từ hôm nay, <em>không đợi đến lúc chữa bệnh</em></h1>
-      <p class="dan">Cơ thể mỗi người vốn có sẵn khả năng tự phục hồi. Ăn uống đúng, vận động đều, ngủ nghỉ hợp lý, giữ tâm an là cách nuôi khả năng ấy mỗi ngày. Khi cơ thể đã mất cân bằng, An đồng hành cùng bạn theo phương pháp Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy, giúp cơ thể thải độc và tế bào phục hồi thuận tự nhiên.</p>
+    <div class="anh"><img src="anh/an-hoa.jpg" alt="Trần Thị Thúy An (An Happy)"></div>
+    <div class="chu">
+      <div class="ten viet-tay">Trần Thị Thúy An</div>
+      <div class="bi-danh">An Happy</div>
+      <h1>Chăm sóc chuyển hóa <small>cho phụ nữ tuổi chuyển giao</small></h1>
+      <p class="theo-doi viet-tay">Theo dõi bằng đo chỉ số sức khỏe định kỳ</p>
+      <p class="khung">Hiểu cơ thể mình, chúng ta cùng đi qua tuổi chuyển giao an bình ❤️</p>
+      <div class="icon-buoc">
+        <div><b class="tron-icon">📋</b><span>Đo 36 chỉ số và soi vi mạch máu</span></div>
+        <div><b class="tron-icon">🌿</b><span>Dưỡng sinh: ăn, ngủ, vận động, thở</span></div>
+        <div><b class="tron-icon">🍵</b><span>Thảo dược trợ dưỡng</span></div>
+        <div><b class="tron-icon">📅</b><span>Đo lại chỉ số mỗi 2 tháng</span></div>
+      </div>
       <div class="cac-nut">
-        <a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Hẹn đo 36 chỉ số sức khỏe miễn phí</a>
+        <a class="nut hong" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn An hẹn đo chỉ số</a>
         <a class="nut vien" href="#hop-tac">Dành cho cơ sở, doanh nghiệp</a>
       </div>
-      <div class="ba-tu"><span>Tử tế</span><span>Bình an</span><span>Chuyên gia chăm sóc sức khỏe</span></div>
     </div>
-    <div class="anh-an">
-      <img src="anh/an-ceo-web.jpg" alt="Trần Thị Thúy An (An Happy)">
-      <div class="the-ten"><b>Trần Thị Thúy An</b>An Happy · Chuyên viên chăm sóc sức khỏe chủ động, Giám đốc toàn quốc AmHapy</div>
+  </div>
+  <div class="bang-hong">
+    <div class="wrap">
+      <div class="cau viet-tay">"Phụ nữ bình an là cái nôi của gia đình bình an"</div>
+      <div class="lien-he"><a href="https://zalo.me/0357258149" target="_blank" rel="noopener">0357 258 149</a><small>Nhắn An hẹn đo chỉ số sức khỏe và soi vi mạch máu</small></div>
+      <div class="lien-he"><a href="https://www.facebook.com/tranthithuyankhoedep" target="_blank" rel="noopener">Facebook</a><small>tranthithuyankhoedep</small></div>
     </div>
+  </div>
+</section>
+
+<!-- DẤU HIỆU TUỔI CHUYỂN GIAO -->
+<section id="dau-hieu">
+  <div class="wrap">
+    <div class="giua">
+      <span class="nhan">Tuổi chuyển giao</span>
+      <h2>Chị có đang thấy mình như vậy?</h2>
+      <p class="dan">Từ khoảng 38 đến 52 tuổi, cơ thể phụ nữ bước vào giai đoạn chuyển giao. Nhiều dấu hiệu đến lặng lẽ và hay bị bỏ qua.</p>
+    </div>
+    <div class="dau-hieu">
+      <div><b class="tron-icon hong">🌸</b><p>Kinh nguyệt thay đổi<small>Chu kỳ không còn đều như trước</small></p></div>
+      <div><b class="tron-icon hong">🌙</b><p>Ngủ chập chờn<small>Khó ngủ, hay thức giấc giữa đêm</small></p></div>
+      <div><b class="tron-icon hong">🔥</b><p>Bốc hỏa<small>Người nóng bừng từng cơn</small></p></div>
+      <div><b class="tron-icon hong">🌧️</b><p>Dễ cáu, hay lo<small>Cảm xúc lên xuống thất thường</small></p></div>
+      <div><b class="tron-icon hong">⚖️</b><p>Tăng cân vùng bụng<small>Ăn như cũ mà vòng bụng vẫn tăng</small></p></div>
+      <div><b class="tron-icon hong">🩸</b><p>Hay mệt, mỡ máu tăng<small>Đứng dậy nhanh dễ chóng mặt</small></p></div>
+    </div>
+    <p class="ket-dau-hieu">Đó là tín hiệu cơ thể đang chuyển giao, không phải điều chị phải chịu đựng một mình. Đo chỉ số để biết cơ thể đang ở đâu, rồi chăm từng chút một.</p>
   </div>
 </section>
 
@@ -246,32 +352,28 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 <!-- TRIẾT LÝ: HAI CON ĐƯỜNG -->
 <section id="triet-ly">
   <div class="wrap">
-    <span class="nhan">Tinh thần</span>
-    <h2>Khỏe thì giữ cân bằng. Mất cân bằng thì giúp cơ thể tự phục hồi.</h2>
-    <p class="dan">Người xưa dạy: không có ngoại nhân mạnh, chỉ có nội nhân yếu. Bệnh dễ đến khi sức đề kháng bên trong suy giảm. Vì vậy An chia việc chăm sóc sức khỏe thành hai chặng, và chặng nào cũng bắt đầu từ chính lối sống của mình.</p>
+    <div class="giua">
+      <span class="nhan">Tinh thần</span>
+      <h2>Khỏe thì giữ cân bằng. Mất cân bằng thì giúp cơ thể tự phục hồi.</h2>
+      <p class="dan">Người xưa dạy: không có ngoại nhân mạnh, chỉ có nội nhân yếu. Chặng nào cũng bắt đầu từ chính lối sống của mình.</p>
+    </div>
     <div class="hai">
       <div class="o">
-        <span class="so">KHI CƠ THỂ ĐANG KHỎE</span>
-        <h3>Dưỡng sinh, cân bằng âm dương</h3>
-        <p>Sống thuận theo nhịp ngày đêm và bốn mùa để thân an, tâm vui.</p>
+        <div class="dau-o"><b class="tron-icon">☯️</b><div><span class="so">KHI CƠ THỂ ĐANG KHỎE</span><h3>Dưỡng sinh, cân bằng âm dương</h3></div></div>
         <ul>
           <li>Ăn đủ 4 nhóm chất, đủ 6 vị, đúng giờ</li>
           <li>Vận động đều, không ngồi lâu một chỗ</li>
-          <li>Ngủ sớm, ngủ sâu, dậy theo bình minh</li>
-          <li>Giữ tâm an, biết ơn, bớt lo âu</li>
-          <li>Đo chỉ số định kỳ để thấy sớm khi cơ thể lệch nhịp</li>
+          <li>Ngủ sớm, ngủ sâu, giữ tâm an</li>
+          <li>Đo chỉ số định kỳ để thấy sớm khi lệch nhịp</li>
         </ul>
       </div>
       <div class="o dam">
-        <span class="so">KHI CƠ THỂ MẤT CÂN BẰNG</span>
-        <h3>Y học tái sinh, Y học dinh dưỡng</h3>
-        <p>Tạo điều kiện để cơ thể tự làm sạch và tái tạo, song hành cùng y học hiện đại khi cần.</p>
+        <div class="dau-o"><b class="tron-icon">🌱</b><div><span class="so">KHI CƠ THỂ MẤT CÂN BẰNG</span><h3>Y học tái sinh, Y học dinh dưỡng</h3></div></div>
         <ul>
           <li>Tìm gốc: thực phẩm, môi trường hay cảm xúc</li>
-          <li>Điều chỉnh ăn uống, sinh hoạt theo thể trạng</li>
-          <li>Thảo dược Việt AmHapy trợ dưỡng, hỗ trợ thải độc và phục hồi tế bào</li>
-          <li>Có người đồng hành theo dõi từng giai đoạn</li>
-          <li>Không tự ý bỏ thuốc đang điều trị theo chỉ định bác sĩ</li>
+          <li>Chỉnh ăn uống, sinh hoạt theo thể trạng</li>
+          <li>Thảo dược Việt AmHapy hỗ trợ thải độc, phục hồi tế bào</li>
+          <li>Không tự ý bỏ thuốc bác sĩ đang chỉ định</li>
         </ul>
       </div>
     </div>
@@ -281,50 +383,16 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 <!-- 4 TRỤ LỐI SỐNG -->
 <section class="nen-kem" id="loi-song">
   <div class="wrap">
-    <span class="nhan">Lối sống lành mạnh</span>
-    <h2>Bốn trụ để giữ sức khỏe mỗi ngày</h2>
-    <p class="dan">Không có món ăn hay sản phẩm nào thay được lối sống. Đây là những điều An áp dụng cho chính mình và gia đình trước khi chia sẻ với mọi người.</p>
+    <div class="giua">
+      <span class="nhan">Lối sống lành mạnh</span>
+      <h2>Bốn trụ giữ sức khỏe mỗi ngày</h2>
+      <p class="dan">Không món ăn hay sản phẩm nào thay được lối sống. An áp dụng cho chính mình và gia đình trước.</p>
+    </div>
     <div class="bon">
-      <div class="tru">
-        <h3>Ăn uống</h3>
-        <p>Thức ăn gần tự nhiên, ít chế biến.</p>
-        <ul>
-          <li>Mỗi ngày đủ đạm, tinh bột tốt, chất béo tốt, đường tự nhiên</li>
-          <li>Ăn đủ 6 vị luân phiên trong tuần</li>
-          <li>No khoảng 70 đến 80%, nhai kỹ, ăn chậm</li>
-          <li>Bớt đồ tinh luyện: đường, muối, dầu tinh chế</li>
-        </ul>
-      </div>
-      <div class="tru">
-        <h3>Vận động</h3>
-        <p>Đều đặn và vừa sức.</p>
-        <ul>
-          <li>Ít nhất 15 phút thể dục mỗi ngày</li>
-          <li>Ngồi làm việc khoảng 30 đến 45 phút thì đứng dậy vận động</li>
-          <li>Thỉnh thoảng nhìn ra xa, nhìn cây xanh cho mắt nghỉ</li>
-          <li>Phơi nắng sáng, vận động nhẹ sau ăn</li>
-        </ul>
-      </div>
-      <div class="tru">
-        <h3>Ngủ nghỉ</h3>
-        <p>Đêm là lúc cơ thể phục hồi.</p>
-        <ul>
-          <li>Lên giường trước 22 giờ 30</li>
-          <li>Từ 23 giờ đến sáng là lúc cần đang ngủ sâu</li>
-          <li>Buổi tối giữ ấm, tránh tắm khuya, uống đá lạnh</li>
-          <li>Buổi trưa nghỉ ngắn để lấy lại sức</li>
-        </ul>
-      </div>
-      <div class="tru">
-        <h3>Tâm an</h3>
-        <p>Cảm xúc cũng nuôi hoặc làm hao cơ thể.</p>
-        <ul>
-          <li>Hít thở sâu, chậm mỗi ngày</li>
-          <li>Buổi tối thư giãn, viết nhật ký, ngồi thiền</li>
-          <li>Biết ơn, kết nối gia đình, có niềm vui</li>
-          <li>Nhận ra lo âu, giận dữ kéo dài và tìm cách xả ra</li>
-        </ul>
-      </div>
+      <div class="tru"><b class="tron-icon">🥗</b><h3>Ăn uống</h3><ul><li>Đủ 4 nhóm chất, đủ 6 vị</li><li>No 7 đến 8 phần, nhai chậm</li><li>Bữa tối sớm và nhẹ</li></ul></div>
+      <div class="tru"><b class="tron-icon">🧘‍♀️</b><h3>Vận động</h3><ul><li>15 phút thể dục mỗi ngày</li><li>Ngồi 30 đến 45 phút thì đứng dậy</li><li>Phơi nắng sáng, đi nhẹ sau ăn</li></ul></div>
+      <div class="tru"><b class="tron-icon">🌙</b><h3>Ngủ nghỉ</h3><ul><li>Lên giường trước 22 giờ 30</li><li>Tối giữ ấm, không tắm khuya</li><li>Trưa nghỉ ngắn lấy sức</li></ul></div>
+      <div class="tru"><b class="tron-icon">💗</b><h3>Tâm an</h3><ul><li>Thở chậm, sâu xuống bụng 3 phút</li><li>Viết nhật ký, ngồi thiền</li><li>Biết ơn, gần gũi gia đình</li></ul></div>
     </div>
   </div>
 </section>
@@ -332,36 +400,38 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 <!-- NHỊP MỘT NGÀY -->
 <section id="nhip-ngay">
   <div class="wrap">
-    <span class="nhan">Sống thuận tự nhiên</span>
-    <h2>Một ngày thuận nhịp âm dương</h2>
-    <p class="dan">Ban ngày dương khí tăng dần, ban đêm âm khí tăng dần. Sống theo nhịp ấy thì cơ thể làm việc đúng lúc, nghỉ đúng lúc.</p>
-    <div class="nhip">
-      <div class="moc"><span class="gio">5h - 7h</span><p>Dậy theo bình minh. Vươn vai, vận động nhẹ, chưa tập nặng. Đây cũng là lúc ruột dễ đi đại tiện nhất.</p></div>
-      <div class="moc"><span class="gio">7h - 9h</span><p>Ăn sáng và bắt đầu làm việc. Bữa sáng ưu tiên trái cây, tinh bột nguyên hạt, vị chua ngọt nhẹ cho đầu óc tỉnh táo.</p></div>
-      <div class="moc"><span class="gio">9h - 11h</span><p>Lúc tỉnh táo, tập trung nhất. Hợp để làm việc khó và ra quyết định quan trọng.</p></div>
-      <div class="moc"><span class="gio">11h - 13h</span><p>Ăn trưa đủ chất, có rau xanh tươi. Nghỉ trưa ngắn để hồi sức.</p></div>
-      <div class="moc"><span class="gio">13h - 17h</span><p>Làm việc tiếp, hiệu suất giảm dần. Cuối buổi tổng kết, thu dọn. Từ 16 giờ hạn chế trái cây chua.</p></div>
-      <div class="moc"><span class="gio">17h - 19h</span><p>Tan làm. Vận động mạnh hơn, tắm, ăn tối. Bữa tối ấm: đạm, chất béo tốt, gia vị gừng, tỏi, quế.</p></div>
-      <div class="moc"><span class="gio">19h - 21h</span><p>Thư giãn, trò chuyện cùng gia đình, viết nhật ký, ngồi thiền.</p></div>
-      <div class="moc"><span class="gio">21h - 23h</span><p>Chuẩn bị đi ngủ, lên giường trước 22 giờ 30.</p></div>
-      <div class="moc"><span class="gio">23h - 5h</span><p>Ngủ sâu. Đây là lúc cơ thể nghỉ ngơi tuyệt đối để tích lũy sức cho ngày mới.</p></div>
+    <div class="giua">
+      <span class="nhan">Sống thuận tự nhiên</span>
+      <h2>Một ngày thuận nhịp âm dương</h2>
+      <p class="dan">Ngày dương khí tăng, đêm âm khí tăng. Sống theo nhịp ấy thì cơ thể làm đúng lúc, nghỉ đúng lúc.</p>
     </div>
-    <p class="ghi">Theo lịch sinh hoạt 12 canh giờ trong khóa Dưỡng sinh Đông phương (trung tâm Cánh Sen Hồng) và nguyên tắc ăn theo giờ của Dinh dưỡng tái sinh tế bào. Giờ thức dậy tính theo bình minh từng mùa, không cứng đúng 6 giờ.</p>
+    <div class="nhip">
+      <div class="moc"><span class="bt">🌅</span><span class="gio">5h - 7h</span><p>Dậy theo bình minh, vận động nhẹ</p></div>
+      <div class="moc"><span class="bt">🍓</span><span class="gio">7h - 9h</span><p>Ăn sáng: trái cây, ngũ cốc nguyên hạt</p></div>
+      <div class="moc"><span class="bt">💡</span><span class="gio">9h - 11h</span><p>Tỉnh táo nhất, làm việc khó</p></div>
+      <div class="moc"><span class="bt">🥬</span><span class="gio">11h - 13h</span><p>Ăn trưa đủ chất, nghỉ trưa ngắn</p></div>
+      <div class="moc"><span class="bt">📋</span><span class="gio">13h - 17h</span><p>Làm việc tiếp, từ 16 giờ bớt trái cây chua</p></div>
+      <div class="moc"><span class="bt">🍲</span><span class="gio">17h - 19h</span><p>Vận động, tắm, bữa tối ấm và nhẹ</p></div>
+      <div class="moc"><span class="bt">🌿</span><span class="gio">19h - 21h</span><p>Thư giãn, trò chuyện cùng gia đình</p></div>
+      <div class="moc"><span class="bt">😴</span><span class="gio">21h - 5h</span><p>Lên giường trước 22 giờ 30, ngủ sâu</p></div>
+    </div>
+    <p class="ghi giua">Theo lịch sinh hoạt trong khóa Dưỡng sinh Đông phương (trung tâm Cánh Sen Hồng) và nguyên tắc ăn theo giờ của Dinh dưỡng tái sinh tế bào. Giờ dậy tính theo bình minh từng mùa.</p>
   </div>
 </section>
-
 <!-- BÀI VIẾT NGẮN -->
 <section class="nen-kem" id="bai-viet">
   <div class="wrap">
+    <div class="giua">
     <span class="nhan">Góc kiến thức</span>
     <h2>Bài viết ngắn, đọc 3 phút</h2>
     <p class="dan">Những điều An học từ Lương y Nguyễn Ngọc Sáng và các thầy dưỡng sinh, viết lại bằng lời dễ hiểu. Bấm vào từng bài để đọc.</p>
+    </div>
 
     <div class="bai-luoi">
 
       <details class="bai">
         <summary>
-          <span class="loai">Dưỡng sinh</span>
+          <div class="dong-dau"><b class="tron-icon hong">🌿</b><span class="loai">Dưỡng sinh</span></div>
           <h3>Dưỡng sinh là gì? Sống thuận trời đất để thân an tâm vui</h3>
           <p>Con người là một phần của tự nhiên. Khỏe là khi mình sống hòa nhịp với ngày đêm, bốn mùa.</p>
           <span class="doc">Đọc tiếp</span>
@@ -380,7 +450,7 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
       <details class="bai">
         <summary>
-          <span class="loai">Y học tái sinh</span>
+          <div class="dong-dau"><b class="tron-icon hong">🌱</b><span class="loai">Y học tái sinh</span></div>
           <h3>Y học tái sinh: đánh thức "vị thần y" trong cơ thể</h3>
           <p>Không thay thế y học hiện đại. Đứng vào đúng chỗ mà thuốc chưa chạm tới: lối sống và quá trình tích tụ hàng chục năm.</p>
           <span class="doc">Đọc tiếp</span>
@@ -410,7 +480,7 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
       <details class="bai">
         <summary>
-          <span class="loai">Khi có vấn đề sức khỏe</span>
+          <div class="dong-dau"><b class="tron-icon hong">🤝</b><span class="loai">Khi có vấn đề sức khỏe</span></div>
           <h3>Ba chân kiềng: vì sao không ai chữa thay được cho mình</h3>
           <p>Bệnh thường đến từ ba phía cùng lúc. Người đồng hành giúp được một chân, hai chân còn lại là của chính mình.</p>
           <span class="doc">Đọc tiếp</span>
@@ -435,7 +505,7 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
       <details class="bai">
         <summary>
-          <span class="loai">Y học dinh dưỡng</span>
+          <div class="dong-dau"><b class="tron-icon hong">🥗</b><span class="loai">Y học dinh dưỡng</span></div>
           <h3>Ăn đủ 4 nhóm, 6 vị, đúng giờ theo âm dương</h3>
           <p>Ăn đủ chất mà thiếu vị thì chỗ thừa chỗ thiếu. Ăn đủ mà sai giờ cũng làm cơ thể lệch.</p>
           <span class="doc">Đọc tiếp</span>
@@ -471,7 +541,7 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
       <details class="bai">
         <summary>
-          <span class="loai">Tự theo dõi</span>
+          <div class="dong-dau"><b class="tron-icon hong">🌡️</b><span class="loai">Tự theo dõi</span></div>
           <h3>Chân ấm, đầu mát: thân nhiệt nói gì về sức khỏe</h3>
           <p>Một chiếc nhiệt kế và một chút để ý mỗi ngày giúp bạn hiểu cơ thể đang nghiêng về lạnh hay nóng.</p>
           <span class="doc">Đọc tiếp</span>
@@ -497,12 +567,13 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
       <details class="bai">
         <summary>
-          <span class="loai">Góc nhìn</span>
+          <div class="dong-dau"><b class="tron-icon hong">🌳</b><span class="loai">Góc nhìn</span></div>
           <h3>Cây y học 7 nhánh: chọn cái phù hợp, không cãi đúng sai</h3>
           <p>Mỗi nền y học có chỗ mạnh riêng. Người khôn ngoan biết lúc nào cần nhánh nào.</p>
           <span class="doc">Đọc tiếp</span>
         </summary>
         <div class="noi-dung">
+          <img class="minh-hoa" src="anh/cay-y-hoc.jpg" alt="Cây y học theo bài giảng của Lương y Nguyễn Ngọc Sáng" loading="lazy">
           <p>Lương y Nguyễn Ngọc Sáng ví y học như một cái cây có 7 nhánh: y học dân gian, y học cổ truyền, y học hiện đại, y học dinh dưỡng, y học tâm linh, y học niềm tin và y học bí truyền.</p>
           <p>Nhánh sau ra đời để bổ sung cho thiếu sót của nhánh trước, không phải để phủ nhận. Vì vậy câu hỏi đúng không phải "phương pháp nào đúng", mà là "phương pháp nào phù hợp với mình lúc này".</p>
           <ul>
@@ -518,17 +589,21 @@ footer img{height:30px;width:auto;margin-bottom:8px}
   </div>
 </section>
 
+
 <!-- THẢO DƯỢC AMHAPY -->
 <section id="thao-duoc">
   <div class="wrap">
-    <span class="nhan">Thảo dược Việt</span>
-    <h2>AmHapy: thảo mộc từ đất mẹ, nam dược cho người Việt</h2>
-    <p class="dan">AmHapy chọn nguồn thảo dược quý sẵn có tại Việt Nam, tái bản những công thức cổ truyền trong dân gian thành hệ sản phẩm từ thảo mộc tự nhiên, để đưa thực phẩm xanh từ đất mẹ đến gần hơn với bàn ăn mỗi gia đình. Tinh thần ấy gắn với lời dạy của danh y Tuệ Tĩnh: "Nam dược trị Nam nhân".</p>
+    <div class="giua">
+      <span class="nhan">Thảo dược Việt</span>
+      <h2>AmHapy: thảo mộc từ đất mẹ, nam dược cho người Việt</h2>
+      <p class="dan">Thảo dược quý của Việt Nam và những công thức cổ truyền, theo tinh thần "Nam dược trị Nam nhân" của danh y Tuệ Tĩnh.</p>
+    </div>
+    <div class="anh-bang"><img src="anh/nam-duoc.jpg" alt="Các sản phẩm thảo dược AmHapy giữa thiên nhiên" loading="lazy"><span>🌿 Nam dược trị Nam nhân</span></div>
 
     <div class="cam-ket">
-      <div><b>Hơn 20 năm sản xuất</b>Thương hiệu thành lập năm 2004 (Công ty TNHH Phát triển Công nghệ Châu Âu H.Y), nhà máy theo tiêu chuẩn quản lý chất lượng ISO 22000.</div>
-      <div><b>Đăng ký với FDA Hoa Kỳ</b>Nhà máy đã đăng ký cơ sở sản xuất thực phẩm với Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ, mã số 19440291342.</div>
-      <div><b>Nhân, Tâm, Trí, Tín</b>Sứ mệnh "Kiến tạo tương lai, nâng tầm người Việt": đồng hành cùng mỗi gia đình chủ động bảo vệ sức khỏe.</div>
+      <div><b>🏭 Hơn 20 năm sản xuất</b>Thành lập năm 2004, nhà máy theo tiêu chuẩn ISO 22000.</div>
+      <div><b>🌎 Đăng ký với FDA Hoa Kỳ</b>Nhà máy đăng ký cơ sở sản xuất thực phẩm, mã số 19440291342.</div>
+      <div><b>🤝 Nhân, Tâm, Trí, Tín</b>Đồng hành cùng mỗi gia đình chủ động bảo vệ sức khỏe.</div>
     </div>
 
     <div class="nhom-sp">
@@ -565,19 +640,20 @@ footer img{height:30px;width:auto;margin-bottom:8px}
   </div>
 </section>
 
+
 <!-- LỘ TRÌNH ĐỒNG HÀNH -->
 <section class="nen-kem" id="lo-trinh">
   <div class="wrap giua">
     <span class="nhan">Cách An đồng hành</span>
     <h2>Hiểu cơ thể mình, rồi mới chọn cách chăm</h2>
-    <p class="dan">Mỗi người một thể trạng, nên không có một gói chung cho tất cả. An đi cùng bạn qua bốn bước.</p>
+    <p class="dan">Mỗi người một thể trạng, nên không có gói chung cho tất cả.</p>
   </div>
   <div class="wrap">
     <div class="lo-trinh">
-      <div class="buoc"><h3>Đo và lắng nghe</h3><p>Đo 36 chỉ số sinh học và soi vi mạch máu, kết hợp hỏi về ăn uống, giấc ngủ, cảm xúc. Kết quả giúp thấy sớm xu hướng, không thay cho xét nghiệm y khoa.</p></div>
-      <div class="buoc"><h3>Dưỡng sinh</h3><p>Cùng bạn chỉnh bữa ăn, giờ ngủ, cách vận động, cách thở. Bắt đầu từ một hai thói quen nhỏ, dễ giữ.</p></div>
-      <div class="buoc"><h3>Thảo dược trợ dưỡng</h3><p>Khi cần, phối hợp thảo dược AmHapy hỗ trợ thải độc và phục hồi tế bào, theo đúng liều, đúng giờ, đều đặn.</p></div>
-      <div class="buoc"><h3>Đo lại, điều chỉnh</h3><p>Đo lại chỉ số khoảng mỗi 2 tháng để cùng nhìn thay đổi thật, rồi điều chỉnh tiếp.</p></div>
+      <div class="buoc"><b class="tron-icon">📋</b><h3>Đo và lắng nghe</h3><p>Đo 36 chỉ số, soi vi mạch máu, hỏi chuyện ăn ngủ, cảm xúc. Không thay xét nghiệm y khoa.</p></div>
+      <div class="buoc"><b class="tron-icon">🌿</b><h3>Dưỡng sinh</h3><p>Chỉnh bữa ăn, giờ ngủ, vận động, hơi thở. Bắt đầu từ một hai thói quen nhỏ.</p></div>
+      <div class="buoc"><b class="tron-icon">🍵</b><h3>Thảo dược trợ dưỡng</h3><p>Khi cần, phối hợp thảo dược AmHapy, đúng liều, đều đặn.</p></div>
+      <div class="buoc"><b class="tron-icon">📅</b><h3>Đo lại, điều chỉnh</h3><p>Khoảng mỗi 2 tháng đo lại để cùng nhìn thay đổi thật.</p></div>
     </div>
   </div>
 </section>
@@ -588,22 +664,25 @@ footer img{height:30px;width:auto;margin-bottom:8px}
     <div>
       <img class="chan-dung" src="anh/an-ceo-web.jpg" alt="Trần Thị Thúy An" loading="lazy">
       <div class="chung-chi">
-        <figure><img src="anh/cc-dinh-duong-web.jpg" alt="Chứng chỉ Tư vấn Dinh dưỡng" loading="lazy"><figcaption>Chứng chỉ Tư vấn Dinh dưỡng, xếp loại Giỏi (2023)</figcaption></figure>
-        <figure><img src="anh/cc-suc-khoe-web.jpg" alt="Chứng chỉ Tư vấn Sức khỏe" loading="lazy"><figcaption>Chứng chỉ Tư vấn Sức khỏe, xếp loại Giỏi (2023)</figcaption></figure>
+        <figure><img src="anh/cc-dinh-duong-web.jpg" alt="Chứng chỉ Tư vấn Dinh dưỡng" loading="lazy"><figcaption>Chứng chỉ Tư vấn Dinh dưỡng, loại Giỏi (2023)</figcaption></figure>
+        <figure><img src="anh/cc-suc-khoe-web.jpg" alt="Chứng chỉ Tư vấn Sức khỏe" loading="lazy"><figcaption>Chứng chỉ Tư vấn Sức khỏe, loại Giỏi (2023)</figcaption></figure>
+        <figure><img src="anh/an-gdtq.jpg" alt="AmHapy chúc mừng Giám đốc toàn quốc Trần Thị Thúy An" loading="lazy"><figcaption>Giám đốc toàn quốc AmHapy</figcaption></figure>
       </div>
     </div>
     <div>
       <span class="nhan">Người đồng hành</span>
       <h2>Trần Thị Thúy An, một đời gieo chữ An</h2>
-      <p>"Tôi chọn dành cả cuộc đời mình để gieo chữ An, thông qua sức khỏe, trí tuệ và sự tử tế."</p>
-      <p>An lớn lên ở Bến Tre trong một gia đình bình dị. Bài học tử tế đầu tiên An nhận từ mẹ, người làm bánh quê nhất định không dùng hàn the: "Làm bánh bán cho người ta ăn để sống, chứ không phải bán cho người ta ăn để chết." Câu nói ấy theo An vào nghề chăm sóc sức khỏe hôm nay.</p>
-      <p>An đến với dinh dưỡng phục hồi từ chính gia đình mình: những năm cùng con trai vượt qua hen suyễn, và hành trình hỗ trợ cha cải thiện sức khỏe. Từ đó An học bài bản, lấy hai chứng chỉ Tư vấn Dinh dưỡng và Tư vấn Sức khỏe (Viện Đào tạo Nhân lực và Hợp tác Quốc tế, 2023), rồi theo học Y học tái sinh với Lương y Nguyễn Ngọc Sáng.</p>
-      <p>An biết rõ vai trò của mình: An là người tư vấn chăm sóc sức khỏe chủ động, không phải bác sĩ điều trị. An không muốn được nhớ như người bán sản phẩm hay người chữa bệnh, mà như một người tử tế, mang lại bình an, hiểu nghề chăm sóc sức khỏe.</p>
-      <p>Hiện An là Giám đốc toàn quốc hệ thống AmHapy, đồng hành cùng khách hàng và đội ngũ đối tác; đặc biệt quan tâm chăm sóc phụ nữ tuổi chuyển giao, vì phụ nữ bình an là cái nôi của gia đình bình an.</p>
+      <p class="loi">"Tôi chọn dành cả cuộc đời mình để gieo chữ An, thông qua sức khỏe, trí tuệ và sự tử tế."</p>
+      <ul class="moc-an">
+        <li><span>🍰</span><div>Lớn lên ở Bến Tre. Mẹ làm bánh quê nhất định không dùng hàn the: <i>"Làm bánh bán cho người ta ăn để sống, chứ không phải bán cho người ta ăn để chết."</i></div></li>
+        <li><span>👩‍👦</span><div>Đến với dinh dưỡng phục hồi từ chính gia đình: cùng con trai vượt qua hen suyễn, cùng cha cải thiện sức khỏe.</div></li>
+        <li><span>🎓</span><div>Hai chứng chỉ Tư vấn Dinh dưỡng và Tư vấn Sức khỏe (2023), theo học Y học tái sinh với Lương y Nguyễn Ngọc Sáng.</div></li>
+        <li><span>💗</span><div>Giám đốc toàn quốc AmHapy. Người tư vấn chăm sóc sức khỏe chủ động, không phải bác sĩ điều trị.</div></li>
+      </ul>
       <div class="nen-tang">
-        <div><b>Y học tái sinh</b>Học từ Lương y Nguyễn Ngọc Sáng: cây y học 7 nhánh, đánh thức vị thần y, kiềng ba chân.</div>
-        <div><b>Dinh dưỡng tái sinh tế bào</b>Ăn thuận tự nhiên, đủ 4 nhóm năng lượng, ăn theo đồng hồ sinh học.</div>
-        <div><b>Dưỡng sinh Đông phương</b>Âm dương, sinh hoạt theo nhịp ngày đêm, bốn mùa (trung tâm Cánh Sen Hồng).</div>
+        <div><b>🌱 Y học tái sinh</b>Cây y học 7 nhánh, vị thần y trong cơ thể, kiềng ba chân.</div>
+        <div><b>🥗 Dinh dưỡng tái sinh tế bào</b>Ăn thuận tự nhiên, đủ 4 nhóm, theo đồng hồ sinh học.</div>
+        <div><b>☯️ Dưỡng sinh Đông phương</b>Âm dương, sinh hoạt theo nhịp ngày đêm, bốn mùa.</div>
       </div>
     </div>
   </div>
@@ -632,51 +711,48 @@ footer img{height:30px;width:auto;margin-bottom:8px}
   <div class="wrap">
     <span class="nhan">Hợp tác</span>
     <h2>Cùng nhau mang giải pháp sức khỏe chủ động đến nhiều người hơn</h2>
-    <p class="dan">An tìm những cơ sở, công ty cùng tâm: muốn khách hàng, học viên, nhân viên của mình khỏe hơn từ gốc, và muốn có thêm giải pháp giá trị thật để phục vụ họ. An không xây hợp tác quanh một sản phẩm, mà quanh giải pháp chăm sóc sức khỏe chủ động: dinh dưỡng, lối sống, vận động, cảm xúc, và thảo dược khi cần.</p>
+    <p class="dan">An tìm những cơ sở cùng tâm, muốn khách hàng, học viên, nhân viên của mình khỏe hơn từ gốc. Hợp tác quanh giải pháp chăm sóc sức khỏe, không quanh một sản phẩm.</p>
 
     <div class="doi-tac">
       <div class="dt">
-        <h3>Spa, dưỡng sinh, vật lý trị liệu</h3>
+        <h3><i>💆‍♀️</i>Spa, dưỡng sinh, vật lý trị liệu</h3>
         <ul>
-          <li>Thêm dịch vụ đo 36 chỉ số, soi vi mạch máu cho khách</li>
-          <li>Thêm giải pháp trợ dưỡng từ bên trong, đi cùng liệu trình bên ngoài</li>
-          <li>Tăng nguồn thu và giá trị phục vụ của cơ sở</li>
-          <li>Khách quay lại vì được theo dõi chỉ số định kỳ</li>
+          <li>Thêm dịch vụ đo 36 chỉ số, soi vi mạch máu</li>
+          <li>Trợ dưỡng bên trong, đi cùng liệu trình bên ngoài</li>
+          <li>Tăng nguồn thu, khách quay lại đo định kỳ</li>
         </ul>
       </div>
       <div class="dt">
-        <h3>Công ty giáo dục, trung tâm, trường học</h3>
+        <h3><i>🏫</i>Giáo dục, trung tâm, trường học</h3>
         <ul>
-          <li>Ngày chăm sóc sức khỏe cho học viên, phụ huynh, nhân viên</li>
-          <li>Buổi chia sẻ khoảng 45 phút: tự chăm sóc sức khỏe thuận tự nhiên</li>
-          <li>Tài liệu dễ hiểu, dễ làm theo tại nhà</li>
-          <li>Thêm một giá trị chăm sóc cho cộng đồng của trung tâm</li>
+          <li>Ngày chăm sóc sức khỏe cho học viên, phụ huynh</li>
+          <li>Buổi chia sẻ 45 phút: tự chăm sóc thuận tự nhiên</li>
+          <li>Tài liệu dễ hiểu, dễ làm tại nhà</li>
         </ul>
       </div>
       <div class="dt">
-        <h3>Doanh nghiệp và cộng đồng</h3>
+        <h3><i>🏢</i>Doanh nghiệp và cộng đồng</h3>
         <ul>
-          <li>Ngày sức khỏe doanh nghiệp cho nhân viên</li>
-          <li>Câu lạc bộ phụ nữ, hội người cao tuổi, câu lạc bộ dưỡng sinh</li>
-          <li>Chuyên gia thể hình, yoga, dinh dưỡng muốn thêm giải pháp cho khách</li>
-          <li>Nhân viên được quan tâm, gắn kết hơn</li>
+          <li>Ngày sức khỏe cho nhân viên</li>
+          <li>Câu lạc bộ phụ nữ, dưỡng sinh, người cao tuổi</li>
+          <li>Chuyên gia yoga, thể hình, dinh dưỡng</li>
         </ul>
       </div>
     </div>
 
     <div class="cach-lam">
-      <div><span>BƯỚC 1</span><b>Gặp gỡ, hiểu nhau</b>Nghe nhu cầu của cơ sở, thống nhất giá trị và cách làm.</div>
-      <div><span>BƯỚC 2</span><b>Ngày chăm sóc sức khỏe</b>Tổ chức thí điểm: đo chỉ số, chia sẻ kiến thức, tư vấn riêng.</div>
-      <div><span>BƯỚC 3</span><b>Đồng hành 90 ngày</b>Chăm sóc, theo dõi người tham gia theo lộ trình rõ ràng.</div>
-      <div><span>BƯỚC 4</span><b>Chuẩn hóa, đào tạo</b>Chuyển giao quy trình, đào tạo nhân sự cơ sở để tự vận hành.</div>
+      <div><span>BƯỚC 1</span><b>Gặp gỡ, hiểu nhau</b>Nghe nhu cầu, thống nhất cách làm.</div>
+      <div><span>BƯỚC 2</span><b>Ngày chăm sóc sức khỏe</b>Thí điểm: đo chỉ số, chia sẻ, tư vấn riêng.</div>
+      <div><span>BƯỚC 3</span><b>Đồng hành 90 ngày</b>Theo dõi người tham gia theo lộ trình rõ ràng.</div>
+      <div><span>BƯỚC 4</span><b>Chuẩn hóa, đào tạo</b>Chuyển giao quy trình để cơ sở tự vận hành.</div>
     </div>
 
     <div class="nguyen-tac">
       <h3 style="font-size:1.1rem;margin-bottom:.5rem">Nguyên tắc An giữ trong mọi hợp tác</h3>
       <ul>
-        <li>Không ép mua, không biến buổi kiểm tra sức khỏe thành buổi bán hàng</li>
-        <li>Người được đo ký phiếu đồng ý; kết quả đo không thay chẩn đoán y khoa</li>
-        <li>Dữ liệu sức khỏe của mỗi người được giữ riêng tư</li>
+        <li>Không ép mua, không biến buổi đo thành buổi bán hàng</li>
+        <li>Người được đo ký phiếu đồng ý, dữ liệu giữ riêng tư</li>
+        <li>Kết quả đo không thay chẩn đoán y khoa</li>
         <li>Không hứa chữa khỏi bệnh, không nói quá về sản phẩm</li>
         <li>Chỉ giới thiệu thảo dược khi người tham gia muốn tìm hiểu</li>
         <li>Thấy dấu hiệu nguy cấp thì khuyên đi khám ngay</li>
@@ -685,12 +761,12 @@ footer img{height:30px;width:auto;margin-bottom:8px}
     <p style="margin-top:26px"><a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Hẹn An trao đổi hợp tác</a></p>
   </div>
 </section>
-
 <!-- HỎI ĐÁP -->
 <section id="hoi-dap">
   <div class="wrap">
     <div class="giua"><span class="nhan">Hỏi đáp</span><h2>Những điều mọi người hay hỏi An</h2></div>
     <div class="hoi-dap">
+      <details><summary>Tôi đang tuổi tiền mãn kinh, có nên đo chỉ số không?</summary><p>Nên. Đây là giai đoạn chuyển hóa thay đổi nhiều. Đo định kỳ giúp chị thấy sớm chỉ số nào đang lệch, như mỡ máu, để chỉnh ăn ngủ, vận động kịp thời. Kết quả đo không thay cho xét nghiệm y khoa.</p></details>
       <details><summary>Tôi chưa có bệnh, có cần quan tâm không?</summary><p>Rất cần. Nhiều rối loạn hình thành âm thầm nhiều năm trước khi thành bệnh. Đo chỉ số định kỳ và giữ lối sống lành mạnh từ sớm là cách phòng bệnh nhẹ nhàng và ít tốn kém nhất.</p></details>
       <details><summary>Đo 36 chỉ số có thay được xét nghiệm ở bệnh viện không?</summary><p>Không. Máy đo 36 chỉ số và soi vi mạch máu giúp nhìn sớm xu hướng để điều chỉnh lối sống. Khi cần chẩn đoán bệnh, bạn vẫn cần xét nghiệm và khám tại cơ sở y tế.</p></details>
       <details><summary>Tôi đang uống thuốc điều trị, có dùng thảo dược được không?</summary><p>Không tự ý ngưng thuốc bác sĩ đã kê. Bạn cho An biết đầy đủ tình trạng và thuốc đang dùng; An sẽ cân nhắc kỹ và khuyên bạn trao đổi thêm với bác sĩ điều trị trước khi dùng thêm bất cứ sản phẩm nào.</p></details>
@@ -704,11 +780,11 @@ footer img{height:30px;width:auto;margin-bottom:8px}
   <div class="wrap">
     <div class="loi-moi">
       <span class="nhan">Bắt đầu từ hôm nay</span>
-      <h2>Hiểu cơ thể mình, cùng nhau sống khỏe và bình an</h2>
-      <p class="dan" style="margin:0 auto">Tại TP.HCM, An kiểm tra sức khỏe miễn phí bằng máy đo 36 chỉ số sinh học và máy soi vi mạch máu. Nhắn An để hẹn lịch.</p>
+      <h2>Hiểu cơ thể mình, cùng đi qua tuổi chuyển giao an bình</h2>
+      <p class="dan" style="margin:0 auto">Tại TP.HCM, An kiểm tra sức khỏe miễn phí bằng máy đo 36 chỉ số và máy soi vi mạch máu. Nhắn An để hẹn lịch nhé.</p>
       <div class="cac-nut">
-        <a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn Zalo 0357 258 149</a>
-        <a class="nut vien" href="#hop-tac">Tìm hiểu hợp tác</a>
+        <a class="nut hong" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn Zalo 0357 258 149</a>
+        <a class="nut vien" href="https://www.facebook.com/tranthithuyankhoedep" target="_blank" rel="noopener">Facebook của An</a>
       </div>
     </div>
   </div>
@@ -718,7 +794,7 @@ footer img{height:30px;width:auto;margin-bottom:8px}
   <div class="wrap chan">
     <div>
       <img src="anh/logo-amhapy-ngang.png" alt="AmHapy">
-      <p><b>An Happy · Trần Thị Thúy An</b><br>Chuyên viên chăm sóc sức khỏe chủ động bằng Y học tái sinh và thảo dược thiên nhiên.<br>Zalo: 0357 258 149</p>
+      <p><b>An Happy · Trần Thị Thúy An</b><br>Chăm sóc chuyển hóa cho phụ nữ tuổi chuyển giao, theo dõi bằng đo chỉ số sức khỏe định kỳ.<br>Zalo: 0357 258 149</p>
     </div>
     <div style="max-width:520px">
       <p>Trang chia sẻ kiến thức của đối tác AmHapy, không phải trang chính thức của Công ty Cổ phần AmHapy Việt Nam. Thông tin sản phẩm theo website amhapy.com.</p>
@@ -729,5 +805,15 @@ footer img{height:30px;width:auto;margin-bottom:8px}
 
 <a class="nut zalo-noi" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn An</a>
 
+<script>
+/* nối 2 chữ cuối bằng khoảng trắng không ngắt, để dòng cuối không còn 1 chữ lẻ */
+document.querySelectorAll("h1,h2,h3,h4,p,li,blockquote,cite,figcaption,td,.the-ten,.sp b,.sp i,.o .so,.nen-tang b,.cam-ket b,.cach-lam b").forEach(function(el){
+  var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),n,last=null;
+  while(n=w.nextNode()){if(n.nodeValue.trim())last=n;}
+  if(!last)return;
+  var t=last.nodeValue.replace(/\s+$/,""),i=t.lastIndexOf(" ");
+  if(i>0&&t.length-i<=16)last.nodeValue=t.slice(0,i)+"\u00a0"+t.slice(i+1)+last.nodeValue.slice(t.length);
+});
+</script>
 </body>
 </html>
