@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Happy | Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy</title>
+<meta name="description" content="Chủ động chăm sóc sức khỏe thuận tự nhiên: dưỡng sinh cân bằng âm dương, Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy hỗ trợ thải độc, phục hồi tế bào. Trần Thị Thúy An đồng hành, Lương y Nguyễn Ngọc Sáng cố vấn chuyên môn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nen:#FBF8F1; --nen2:#F3EEE2; --la:#E7EEDF;
+  --xanh:#3F6E34; --xanh-dam:#22401D; --chu:#2B2A26; --chu-nhat:#5E5B52;
+  --mat-ong:#C38534; --dat:#9A5B2E; --vien:#E2DACB;
+  --bo:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--nen);color:var(--chu);line-height:1.7;font-size:16.5px}
+img{max-width:100%;display:block}
+a{color:var(--xanh)}
+h1,h2,h3,h4{font-family:"Lora","Times New Roman","Noto Serif",serif;color:var(--xanh-dam);line-height:1.3}
+h2{font-size:clamp(1.65rem,4vw,2.4rem);margin-bottom:.6rem}
+h3{font-size:1.25rem;margin-bottom:.4rem}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.nhan{display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dat);font-weight:600;margin-bottom:.6rem}
+.dan{color:var(--chu-nhat);max-width:720px;font-size:1.05rem}
+.giua{text-align:center}.giua .dan{margin:0 auto}
+
+/* đầu trang */
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
+.dau{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.dau img{height:34px;width:auto}
+.dau nav{display:flex;gap:22px;font-size:.92rem}
+.dau nav a{text-decoration:none;color:var(--chu);font-weight:500}
+.dau nav a:hover{color:var(--xanh)}
+.nut{display:inline-block;background:var(--xanh);color:#fff;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.97rem;transition:.2s;border:2px solid var(--xanh)}
+.nut:hover{background:var(--xanh-dam);border-color:var(--xanh-dam)}
+.nut.vien{background:transparent;color:var(--xanh)}
+.nut.vien:hover{background:var(--xanh);color:#fff}
+.nut.nho{padding:8px 16px;font-size:.88rem}
+
+/* hero */
+.hero{padding:56px 0 64px;background:radial-gradient(1200px 500px at 85% 10%,#E5EDDC 0,transparent 60%),var(--nen)}
+.hero .luoi{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.5rem);margin-bottom:1rem}
+.hero h1 em{color:var(--xanh);font-style:italic}
+.hero .dan{font-size:1.12rem;margin-bottom:1.6rem}
+.hero .cac-nut{display:flex;flex-wrap:wrap;gap:12px}
+.anh-an{position:relative}
+.anh-an img{border-radius:220px 220px 24px 24px;aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 20px 50px rgba(34,64,29,.18)}
+.the-ten{position:absolute;left:-22px;bottom:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.1);font-size:.88rem;max-width:250px}
+.the-ten b{display:block;font-family:"Lora","Times New Roman",serif;color:var(--xanh-dam);font-size:1.02rem}
+.ba-tu{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.ba-tu span{background:var(--la);color:var(--xanh-dam);padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:500}
+
+/* trích dẫn */
+.trich{background:var(--xanh-dam);color:#F3EEE2;padding:56px 0}
+.trich blockquote{font-family:"Lora","Times New Roman",serif;font-size:clamp(1.25rem,3vw,1.75rem);font-style:italic;max-width:860px;margin:0 auto;text-align:center;line-height:1.55}
+.trich cite{display:block;text-align:center;margin-top:14px;font-style:normal;font-size:.92rem;color:#C9D7BE}
+
+/* hai con đường */
+.hai{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.o{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:30px}
+.o .so{font-family:"Lora","Times New Roman",serif;font-size:.9rem;color:var(--mat-ong);font-weight:700;letter-spacing:.08em}
+.o ul{margin:.6rem 0 0 1.1rem}.o li{margin:.25rem 0}
+.o.dam{background:var(--la);border-color:#D3DFC8}
+
+/* 4 trụ */
+.bon{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.tru{background:#fff;border-radius:var(--bo);padding:24px;border-top:4px solid var(--xanh)}
+.tru:nth-child(2){border-color:var(--mat-ong)}.tru:nth-child(3){border-color:#6E8FA8}.tru:nth-child(4){border-color:var(--dat)}
+.tru p{font-size:.95rem;color:var(--chu-nhat)}
+.tru ul{font-size:.93rem;margin:.5rem 0 0 1rem;color:var(--chu)}
+
+/* nhịp ngày */
+.nen-kem{background:var(--nen2)}
+.nhip{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.moc{background:#fff;border-radius:14px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.moc .gio{font-family:"Lora","Times New Roman",serif;font-weight:700;color:var(--xanh);min-width:76px;font-size:1.02rem}
+.moc p{font-size:.93rem}
+.ghi{font-size:.85rem;color:var(--chu-nhat);margin-top:16px}
+
+/* bài viết */
+.bai-luoi{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+details.bai{background:#fff;border:1px solid var(--vien);border-radius:var(--bo);padding:24px 26px;transition:.2s}
+details.bai[open]{grid-column:1/-1;box-shadow:0 12px 34px rgba(34,64,29,.08)}
+details.bai summary{list-style:none;cursor:pointer}
+details.bai summary::-webkit-details-marker{display:none}
+details.bai summary .loai{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dat);font-weight:600}
+details.bai summary h3{margin:.3rem 0}
+details.bai summary p{color:var(--chu-nhat);font-size:.95rem}
+details.bai summary .doc{display:inline-block;margin-top:.6rem;color:var(--xanh);font-weight:600;font-size:.92rem}
+details.bai[open] summary .doc{display:none}
+.noi-dung{margin-top:18px;border-top:1px dashed var(--vien);padding-top:18px;max-width:820px}
+.noi-dung p{margin:.6rem 0}
+.noi-dung h4{font-size:1.06rem;margin:1.2rem 0 .3rem}
+.noi-dung ul,.noi-dung ol{margin:.4rem 0 .4rem 1.3rem}.noi-dung li{margin:.25rem 0}
+.noi-dung .nguon{font-size:.85rem;color:var(--chu-nhat);margin-top:1rem;font-style:italic}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.8rem 0}
+th,td{border:1px solid var(--vien);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--la);color:var(--xanh-dam);font-weight:600}
+.bang-cuon{overflow-x:auto}
+.kieng{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1rem 0}
+.kieng div{background:var(--nen2);border-radius:12px;padding:14px}
+.kieng b{color:var(--xanh-dam);font-family:"Lora","Times New Roman",serif}
+
+/* sản phẩm */
+.nhom-sp{margin-top:40px}
+.nhom-sp h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.nhom-sp h3 small{font-family:"Be Vietnam Pro";font-weight:500;font-size:.9rem;color:var(--chu-nhat)}
+.sp-luoi{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px}
+.sp{background:#fff;border-radius:var(--bo);overflow:hidden;border:1px solid var(--vien);display:flex;flex-direction:column}
+.sp img{aspect-ratio:1/1;object-fit:cover;background:#EEE}
+.sp div{padding:14px 16px 18px}
+.sp b{font-family:"Lora","Times New Roman",serif;color:var(--xanh-dam);font-size:1.05rem;display:block}
+.sp i{font-size:.85rem;color:var(--dat);display:block;margin:.1rem 0 .4rem}
+.sp p{font-size:.88rem;color:var(--chu-nhat);line-height:1.55}
+.cam-ket{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.cam-ket div{background:var(--la);border-radius:14px;padding:18px}
+.cam-ket b{display:block;font-family:"Lora","Times New Roman",serif;color:var(--xanh-dam)}
+.luu-y{margin-top:22px;background:#FFF7E8;border-left:4px solid var(--mat-ong);padding:14px 18px;border-radius:8px;font-size:.92rem}
+
+/* lộ trình */
+.lo-trinh{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;counter-reset:b}
+.buoc{background:#fff;border-radius:var(--bo);padding:24px;position:relative}
+.buoc::before{counter-increment:b;content:counter(b);position:absolute;top:-16px;left:22px;width:34px;height:34px;border-radius:50%;background:var(--xanh);color:#fff;display:grid;place-items:center;font-weight:700;font-family:"Lora","Times New Roman",serif}
+.buoc h3{margin-top:8px;font-size:1.1rem}
+.buoc p{font-size:.93rem;color:var(--chu-nhat)}
+
+/* An và Thầy */
+.ve-an{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.ve-an img.chan-dung{border-radius:var(--bo);box-shadow:0 14px 40px rgba(0,0,0,.12)}
+.ve-an p{margin:.7rem 0}
+.chung-chi{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.chung-chi figure{background:#fff;border:1px solid var(--vien);border-radius:12px;padding:8px}
+.chung-chi figcaption{font-size:.82rem;color:var(--chu-nhat);padding:6px 4px 2px}
+.thay{margin-top:56px;background:#fff;border-radius:24px;padding:36px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;border:1px solid var(--vien)}
+.thay .tron{width:150px;height:150px;border-radius:50%;background:linear-gradient(135deg,var(--xanh),var(--xanh-dam));color:#F3EEE2;display:grid;place-items:center;font-family:"Lora","Times New Roman",serif;font-size:2.6rem;text-align:center}
+.thay .anh-thay{width:180px;height:180px;border-radius:50%;object-fit:cover;object-position:center 12%;background:#fff;border:4px solid var(--la);box-shadow:0 10px 26px rgba(34,64,29,.15)}
+.thay .tron small{display:block;font-size:.7rem;font-family:"Be Vietnam Pro";opacity:.8;margin-top:-30px}
+.thay ul{margin:.5rem 0 0 1.1rem}
+.nen-tang{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.nen-tang div{background:var(--nen2);border-radius:14px;padding:16px;font-size:.92rem}
+.nen-tang b{display:block;color:var(--xanh-dam);font-family:"Lora","Times New Roman",serif}
+
+/* hợp tác */
+.hop-tac{background:linear-gradient(180deg,var(--xanh-dam),#2F5527);color:#EDF2E7}
+.hop-tac h2,.hop-tac h3{color:#fff}
+.hop-tac .dan{color:#D5E0CB}
+.hop-tac .nhan{color:#E9C27F}
+.doi-tac{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.dt{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--bo);padding:24px}
+.dt ul{margin:.5rem 0 0 1.1rem;font-size:.94rem}.dt li{margin:.3rem 0}
+.cach-lam{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+.cach-lam div{background:#fff;color:var(--chu);border-radius:14px;padding:18px}
+.cach-lam b{display:block;color:var(--xanh-dam);font-family:"Lora","Times New Roman",serif}
+.cach-lam span{font-size:.8rem;color:var(--mat-ong);font-weight:700;letter-spacing:.1em}
+.nguyen-tac{margin-top:26px;background:rgba(0,0,0,.18);border-radius:14px;padding:20px 24px}
+.nguyen-tac ul{columns:2;column-gap:32px;margin-left:1.1rem;font-size:.94rem}
+.nguyen-tac li{margin:.3rem 0;break-inside:avoid}
+.hop-tac .nut{background:#E9C27F;border-color:#E9C27F;color:var(--xanh-dam)}
+.hop-tac .nut:hover{background:#fff;border-color:#fff}
+
+/* hỏi đáp */
+.hoi-dap{max-width:820px;margin:30px auto 0}
+.hoi-dap details{border-bottom:1px solid var(--vien);padding:16px 0}
+.hoi-dap summary{cursor:pointer;font-weight:600;color:var(--xanh-dam);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.hoi-dap summary::after{content:"+";font-size:1.3rem;color:var(--xanh)}
+.hoi-dap details[open] summary::after{content:"\2212"}
+.hoi-dap p{margin-top:.6rem;color:var(--chu-nhat)}
+
+/* lời mời */
+.loi-moi{background:var(--la);border-radius:28px;padding:48px 32px;text-align:center}
+.loi-moi .cac-nut{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+footer{padding:40px 0 90px;font-size:.85rem;color:var(--chu-nhat);border-top:1px solid var(--vien)}
+footer .chan{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer img{height:30px;width:auto;margin-bottom:8px}
+.zalo-noi{position:fixed;right:16px;bottom:16px;z-index:60;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+
+@media (max-width:960px){
+  .dau nav{display:none}
+  .hero .luoi,.ve-an{grid-template-columns:1fr}
+  .anh-an{max-width:380px;margin:0 auto}
+  .the-ten{left:8px}
+  .bon,.lo-trinh,.cach-lam{grid-template-columns:1fr 1fr}
+  .sp-luoi{grid-template-columns:1fr 1fr}
+  .nhip,.doi-tac,.cam-ket,.nen-tang{grid-template-columns:1fr}
+  .thay{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:640px){
+  section{padding:54px 0}
+  .hai,.bai-luoi,.bon,.lo-trinh,.cach-lam,.kieng{grid-template-columns:1fr}
+  .nguyen-tac ul{columns:1}
+  .o,.thay{padding:22px}
+  .dau .nut.nho{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap dau">
+    <a href="#dau"><img src="anh/logo-amhapy-ngang.png" alt="AmHapy"></a>
+    <nav>
+      <a href="#triet-ly">Triết lý</a>
+      <a href="#loi-song">Lối sống</a>
+      <a href="#bai-viet">Bài viết</a>
+      <a href="#thao-duoc">Thảo dược AmHapy</a>
+      <a href="#ve-an">Về An</a>
+      <a href="#hop-tac">Hợp tác</a>
+    </nav>
+    <a class="nut nho" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn Zalo cho An</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="dau">
+  <div class="wrap luoi">
+    <div>
+      <span class="nhan">Y học tái sinh · Y học dinh dưỡng · Thảo dược Việt</span>
+      <h1>Phòng bệnh từ hôm nay, <em>không đợi đến lúc chữa bệnh</em></h1>
+      <p class="dan">Cơ thể mỗi người vốn có sẵn khả năng tự phục hồi. Ăn uống đúng, vận động đều, ngủ nghỉ hợp lý, giữ tâm an là cách nuôi khả năng ấy mỗi ngày. Khi cơ thể đã mất cân bằng, An đồng hành cùng bạn theo phương pháp Y học tái sinh, Y học dinh dưỡng và thảo dược Việt AmHapy, giúp cơ thể thải độc và tế bào phục hồi thuận tự nhiên.</p>
+      <div class="cac-nut">
+        <a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Hẹn đo 36 chỉ số sức khỏe miễn phí</a>
+        <a class="nut vien" href="#hop-tac">Dành cho cơ sở, doanh nghiệp</a>
+      </div>
+      <div class="ba-tu"><span>Tử tế</span><span>Bình an</span><span>Chuyên gia chăm sóc sức khỏe</span></div>
+    </div>
+    <div class="anh-an">
+      <img src="anh/an-ceo-web.jpg" alt="Trần Thị Thúy An (An Happy)">
+      <div class="the-ten"><b>Trần Thị Thúy An</b>An Happy · Chuyên viên chăm sóc sức khỏe chủ động, Giám đốc toàn quốc AmHapy</div>
+    </div>
+  </div>
+</section>
+
+<div class="trich">
+  <div class="wrap">
+    <blockquote>"Khoa học chỉ sửa được những máy móc hư hỏng do khoa học tạo ra. Thiên nhiên biết cách phục hồi những bất toàn do thiên nhiên tạo ra."</blockquote>
+    <cite>Lời kết trong các bài giảng Y học tái sinh của Lương y Nguyễn Ngọc Sáng</cite>
+  </div>
+</div>
+
+<!-- TRIẾT LÝ: HAI CON ĐƯỜNG -->
+<section id="triet-ly">
+  <div class="wrap">
+    <span class="nhan">Tinh thần</span>
+    <h2>Khỏe thì giữ cân bằng. Mất cân bằng thì giúp cơ thể tự phục hồi.</h2>
+    <p class="dan">Người xưa dạy: không có ngoại nhân mạnh, chỉ có nội nhân yếu. Bệnh dễ đến khi sức đề kháng bên trong suy giảm. Vì vậy An chia việc chăm sóc sức khỏe thành hai chặng, và chặng nào cũng bắt đầu từ chính lối sống của mình.</p>
+    <div class="hai">
+      <div class="o">
+        <span class="so">KHI CƠ THỂ ĐANG KHỎE</span>
+        <h3>Dưỡng sinh, cân bằng âm dương</h3>
+        <p>Sống thuận theo nhịp ngày đêm và bốn mùa để thân an, tâm vui.</p>
+        <ul>
+          <li>Ăn đủ 4 nhóm chất, đủ 6 vị, đúng giờ</li>
+          <li>Vận động đều, không ngồi lâu một chỗ</li>
+          <li>Ngủ sớm, ngủ sâu, dậy theo bình minh</li>
+          <li>Giữ tâm an, biết ơn, bớt lo âu</li>
+          <li>Đo chỉ số định kỳ để thấy sớm khi cơ thể lệch nhịp</li>
+        </ul>
+      </div>
+      <div class="o dam">
+        <span class="so">KHI CƠ THỂ MẤT CÂN BẰNG</span>
+        <h3>Y học tái sinh, Y học dinh dưỡng</h3>
+        <p>Tạo điều kiện để cơ thể tự làm sạch và tái tạo, song hành cùng y học hiện đại khi cần.</p>
+        <ul>
+          <li>Tìm gốc: thực phẩm, môi trường hay cảm xúc</li>
+          <li>Điều chỉnh ăn uống, sinh hoạt theo thể trạng</li>
+          <li>Thảo dược Việt AmHapy trợ dưỡng, hỗ trợ thải độc và phục hồi tế bào</li>
+          <li>Có người đồng hành theo dõi từng giai đoạn</li>
+          <li>Không tự ý bỏ thuốc đang điều trị theo chỉ định bác sĩ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 TRỤ LỐI SỐNG -->
+<section class="nen-kem" id="loi-song">
+  <div class="wrap">
+    <span class="nhan">Lối sống lành mạnh</span>
+    <h2>Bốn trụ để giữ sức khỏe mỗi ngày</h2>
+    <p class="dan">Không có món ăn hay sản phẩm nào thay được lối sống. Đây là những điều An áp dụng cho chính mình và gia đình trước khi chia sẻ với mọi người.</p>
+    <div class="bon">
+      <div class="tru">
+        <h3>Ăn uống</h3>
+        <p>Thức ăn gần tự nhiên, ít chế biến.</p>
+        <ul>
+          <li>Mỗi ngày đủ đạm, tinh bột tốt, chất béo tốt, đường tự nhiên</li>
+          <li>Ăn đủ 6 vị luân phiên trong tuần</li>
+          <li>No khoảng 70 đến 80%, nhai kỹ, ăn chậm</li>
+          <li>Bớt đồ tinh luyện: đường, muối, dầu tinh chế</li>
+        </ul>
+      </div>
+      <div class="tru">
+        <h3>Vận động</h3>
+        <p>Đều đặn và vừa sức.</p>
+        <ul>
+          <li>Ít nhất 15 phút thể dục mỗi ngày</li>
+          <li>Ngồi làm việc khoảng 30 đến 45 phút thì đứng dậy vận động</li>
+          <li>Thỉnh thoảng nhìn ra xa, nhìn cây xanh cho mắt nghỉ</li>
+          <li>Phơi nắng sáng, vận động nhẹ sau ăn</li>
+        </ul>
+      </div>
+      <div class="tru">
+        <h3>Ngủ nghỉ</h3>
+        <p>Đêm là lúc cơ thể phục hồi.</p>
+        <ul>
+          <li>Lên giường trước 22 giờ 30</li>
+          <li>Từ 23 giờ đến sáng là lúc cần đang ngủ sâu</li>
+          <li>Buổi tối giữ ấm, tránh tắm khuya, uống đá lạnh</li>
+          <li>Buổi trưa nghỉ ngắn để lấy lại sức</li>
+        </ul>
+      </div>
+      <div class="tru">
+        <h3>Tâm an</h3>
+        <p>Cảm xúc cũng nuôi hoặc làm hao cơ thể.</p>
+        <ul>
+          <li>Hít thở sâu, chậm mỗi ngày</li>
+          <li>Buổi tối thư giãn, viết nhật ký, ngồi thiền</li>
+          <li>Biết ơn, kết nối gia đình, có niềm vui</li>
+          <li>Nhận ra lo âu, giận dữ kéo dài và tìm cách xả ra</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NHỊP MỘT NGÀY -->
+<section id="nhip-ngay">
+  <div class="wrap">
+    <span class="nhan">Sống thuận tự nhiên</span>
+    <h2>Một ngày thuận nhịp âm dương</h2>
+    <p class="dan">Ban ngày dương khí tăng dần, ban đêm âm khí tăng dần. Sống theo nhịp ấy thì cơ thể làm việc đúng lúc, nghỉ đúng lúc.</p>
+    <div class="nhip">
+      <div class="moc"><span class="gio">5h - 7h</span><p>Dậy theo bình minh. Vươn vai, vận động nhẹ, chưa tập nặng. Đây cũng là lúc ruột dễ đi đại tiện nhất.</p></div>
+      <div class="moc"><span class="gio">7h - 9h</span><p>Ăn sáng và bắt đầu làm việc. Bữa sáng ưu tiên trái cây, tinh bột nguyên hạt, vị chua ngọt nhẹ cho đầu óc tỉnh táo.</p></div>
+      <div class="moc"><span class="gio">9h - 11h</span><p>Lúc tỉnh táo, tập trung nhất. Hợp để làm việc khó và ra quyết định quan trọng.</p></div>
+      <div class="moc"><span class="gio">11h - 13h</span><p>Ăn trưa đủ chất, có rau xanh tươi. Nghỉ trưa ngắn để hồi sức.</p></div>
+      <div class="moc"><span class="gio">13h - 17h</span><p>Làm việc tiếp, hiệu suất giảm dần. Cuối buổi tổng kết, thu dọn. Từ 16 giờ hạn chế trái cây chua.</p></div>
+      <div class="moc"><span class="gio">17h - 19h</span><p>Tan làm. Vận động mạnh hơn, tắm, ăn tối. Bữa tối ấm: đạm, chất béo tốt, gia vị gừng, tỏi, quế.</p></div>
+      <div class="moc"><span class="gio">19h - 21h</span><p>Thư giãn, trò chuyện cùng gia đình, viết nhật ký, ngồi thiền.</p></div>
+      <div class="moc"><span class="gio">21h - 23h</span><p>Chuẩn bị đi ngủ, lên giường trước 22 giờ 30.</p></div>
+      <div class="moc"><span class="gio">23h - 5h</span><p>Ngủ sâu. Đây là lúc cơ thể nghỉ ngơi tuyệt đối để tích lũy sức cho ngày mới.</p></div>
+    </div>
+    <p class="ghi">Theo lịch sinh hoạt 12 canh giờ trong khóa Dưỡng sinh Đông phương (trung tâm Cánh Sen Hồng) và nguyên tắc ăn theo giờ của Dinh dưỡng tái sinh tế bào. Giờ thức dậy tính theo bình minh từng mùa, không cứng đúng 6 giờ.</p>
+  </div>
+</section>
+
+<!-- BÀI VIẾT NGẮN -->
+<section class="nen-kem" id="bai-viet">
+  <div class="wrap">
+    <span class="nhan">Góc kiến thức</span>
+    <h2>Bài viết ngắn, đọc 3 phút</h2>
+    <p class="dan">Những điều An học từ Lương y Nguyễn Ngọc Sáng và các thầy dưỡng sinh, viết lại bằng lời dễ hiểu. Bấm vào từng bài để đọc.</p>
+
+    <div class="bai-luoi">
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Dưỡng sinh</span>
+          <h3>Dưỡng sinh là gì? Sống thuận trời đất để thân an tâm vui</h3>
+          <p>Con người là một phần của tự nhiên. Khỏe là khi mình sống hòa nhịp với ngày đêm, bốn mùa.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <p>Dưỡng sinh là nuôi dưỡng sự sống. Gốc của dưỡng sinh phương Đông là quan niệm con người và trời đất hợp nhất: trời có ngày đêm, bốn mùa thì cơ thể cũng có nhịp làm việc và nghỉ ngơi tương ứng.</p>
+          <h4>Cân bằng âm dương là gì?</h4>
+          <p>Ban ngày là dương: sáng, ấm, động. Ban đêm là âm: tối, mát, tĩnh. Tính trọn 24 giờ thì sáng tối cân bằng. Mọi thay đổi làm mất cân bằng dẫn đến rối loạn, và quá trình phục hồi chính là thiết lập lại sự cân bằng ấy.</p>
+          <h4>Nuôi chính khí bên trong</h4>
+          <p>"Không có ngoại nhân mạnh, chỉ có nội nhân yếu." Thời tiết, vi khuẩn, căng thẳng luôn có đó, nhưng bệnh dễ đến khi sức đề kháng bên trong yếu. Phòng bệnh vì thế là nâng sức đề kháng từ ăn, ngủ, vận động và cảm xúc.</p>
+          <h4>Năm điều làm hao sức (Ngũ lao)</h4>
+          <p>Nhìn lâu hại huyết, nằm lâu hại khí, ngồi lâu hại thịt, đứng lâu hại xương, đi lâu hại gân. Bạn vẫn có thể làm việc nhiều giờ mỗi ngày, nhưng đừng liên tục: khoảng 30 đến 45 phút đứng dậy vận động, nhìn ra xa cho mắt nghỉ.</p>
+          <p class="nguon">Theo khóa Y học cơ sở và Dưỡng sinh Đông phương của Thầy Hiệp, trung tâm Cánh Sen Hồng.</p>
+        </div>
+      </details>
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Y học tái sinh</span>
+          <h3>Y học tái sinh: đánh thức "vị thần y" trong cơ thể</h3>
+          <p>Không thay thế y học hiện đại. Đứng vào đúng chỗ mà thuốc chưa chạm tới: lối sống và quá trình tích tụ hàng chục năm.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <p>Y học hiện đại rất giỏi xử lý biến cố cấp tính: gãy xương, nhiễm trùng, xuất huyết, đột quỵ. Nhưng phần lớn bệnh mạn tính hôm nay lại hình thành âm thầm qua nhiều năm. Lương y Nguyễn Ngọc Sáng gọi tên ba nguồn tích tụ đó là Tam độc:</p>
+          <ol>
+            <li><b>Thực phẩm:</b> vừa thừa chất béo xấu, hóa chất tồn dư, vừa thiếu vi chất.</li>
+            <li><b>Môi trường:</b> nơi sống, nơi làm việc ô nhiễm.</li>
+            <li><b>Tâm trạng:</b> căng thẳng, lo âu kéo dài.</li>
+          </ol>
+          <p>Y học tái sinh dựa trên niềm tin rằng cơ thể vốn có khả năng tự phục hồi. Việc của mình là bớt nạp độc, bổ sung đủ dưỡng chất và cho cơ thể đủ thời gian để tự làm sạch, tự tái tạo.</p>
+          <h4>Năm chặng cơ thể đi qua (theo AmHapy)</h4>
+          <ol>
+            <li><b>Tầm soát:</b> cơ thể "rà" lại những tổn thương cũ, có khi triệu chứng cũ thoáng quay lại.</li>
+            <li><b>Tấn công:</b> nuôi sức đề kháng để cơ thể tự chống lại cái xấu.</li>
+            <li><b>Đào thải:</b> độc tố được đẩy ra qua đường tiêu, tiểu, mồ hôi, hơi thở.</li>
+            <li><b>Tái tạo:</b> tế bào khỏe thay dần tế bào hư hỏng.</li>
+            <li><b>Cân bằng:</b> cơ thể về lại thế quân bình và giữ được lâu dài.</li>
+          </ol>
+          <p>Mỗi cơ thể phản ứng khác nhau, nên cần người đồng hành theo dõi sát và đo lại chỉ số định kỳ. Có dấu hiệu bất thường hoặc nguy cấp thì đi khám ngay.</p>
+          <h4>Song hành, không đối đầu</h4>
+          <p>Thầy Sáng nói rõ trong bài giảng về ung thư: "Chúng tôi không kêu gọi người bệnh từ bỏ các giải pháp điều trị ung thư đang áp dụng, mà đóng góp thêm sự hỗ trợ để cùng giúp họ mau chóng hồi phục dựa vào dinh dưỡng lành mạnh và tâm lý tích cực vươn lên." An giữ đúng tinh thần đó với mọi người An đồng hành.</p>
+          <p class="nguon">Theo Chuỗi kiến thức sức khỏe tối thứ Năm và bài "Đánh thức vị Thần y trong cơ thể" của Lương y Nguyễn Ngọc Sáng.</p>
+        </div>
+      </details>
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Khi có vấn đề sức khỏe</span>
+          <h3>Ba chân kiềng: vì sao không ai chữa thay được cho mình</h3>
+          <p>Bệnh thường đến từ ba phía cùng lúc. Người đồng hành giúp được một chân, hai chân còn lại là của chính mình.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <p>Lương y Nguyễn Ngọc Sáng ví sức khỏe như chiếc kiềng ba chân. Muốn kiềng đứng vững, cả ba chân phải được chăm cùng lúc.</p>
+          <div class="kieng">
+            <div><b>Chân 1: Thân</b><br>Những rối loạn của cơ thể: chuyển hóa, nhiễm khuẩn, thời tiết. Chân này được hỗ trợ bằng dinh dưỡng, thảo dược trợ dưỡng và y học khi cần.</div>
+            <div><b>Chân 2: Tâm</b><br>Lo âu, giận dữ, căng thẳng kéo dài làm hao năng lượng cơ thể. Chỉ chính mình làm được: thiền định, yoga, cầu nguyện.</div>
+            <div><b>Chân 3: Lối sống tích lũy</b><br>Thầy gọi là nghiệp bệnh: hệ quả của thói quen ăn uống, sinh hoạt, cách sống nhiều năm. Chỉ chính mình nhìn lại và sửa được.</div>
+          </div>
+          <p>Thầy nhắc một nguyên tắc: <b>"Phúc chủ, tay thầy."</b> Sản phẩm hay người tư vấn chỉ chạm được chân Thân. Hai chân Tâm và Lối sống không ai làm thay được. Đây cũng là lý do An không hứa chữa khỏi cho ai, mà cùng bạn chăm cả ba chân kiềng.</p>
+          <h4>Bắt đầu từ đâu?</h4>
+          <ul>
+            <li>Thân: đo chỉ số, điều chỉnh bữa ăn, bổ sung đúng thứ cơ thể thiếu.</li>
+            <li>Tâm: hít thở sâu, ngồi thiền, tập yoga, nuôi lòng biết ơn.</li>
+            <li>Lối sống: chọn một thói quen để đổi trước (ngủ sớm hơn, bớt đồ chiên rán, bớt đồ uống lạnh buổi tối) và giữ đều.</li>
+          </ul>
+          <p class="nguon">Theo Quy luật Kiềng ba chân, bản quyền Lương y Nguyễn Ngọc Sáng.</p>
+        </div>
+      </details>
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Y học dinh dưỡng</span>
+          <h3>Ăn đủ 4 nhóm, 6 vị, đúng giờ theo âm dương</h3>
+          <p>Ăn đủ chất mà thiếu vị thì chỗ thừa chỗ thiếu. Ăn đủ mà sai giờ cũng làm cơ thể lệch.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <h4>Bốn nhóm tế bào cần mỗi ngày</h4>
+          <ul>
+            <li><b>Đạm:</b> nuôi tế bào, nuôi tủy xương tạo máu. Từ đậu đen, đậu đỏ, đậu xanh, đậu nành, hạt, cá, thịt.</li>
+            <li><b>Tinh bột tốt:</b> năng lượng bền cho cả ngày. Từ gạo lứt, khoai lang, bí đỏ, yến mạch, bắp.</li>
+            <li><b>Chất béo tốt:</b> giữ ấm cơ thể, nuôi tủy. Từ mè, đậu phộng, óc chó, hạt điều, dầu mè, dầu ô liu.</li>
+            <li><b>Đường tự nhiên:</b> nuôi não và sức đề kháng. Từ trái cây theo mùa, đường không tinh luyện. Ăn ngọt thì nhớ vận động.</li>
+          </ul>
+          <p>Đường và béo là một cặp âm dương: chỉ ăn ngọt bỏ béo thì người dễ lạnh, chỉ ăn béo bỏ ngọt thì dễ nóng.</p>
+          <h4>Sáu vị dẫn dinh dưỡng đi khắp cơ thể</h4>
+          <div class="bang-cuon">
+          <table>
+            <tr><th>Cặp vị</th><th>Dẫn đi đâu</th><th>Có trong</th><th>Lúc nên dùng</th></tr>
+            <tr><td>Chua</td><td>Lên đầu, giúp tỉnh táo, làm thông</td><td>Chanh, cam, tắc, bưởi, khóm</td><td>Buổi sáng. Hạn chế từ 16 giờ, người hay lạnh dùng ít</td></tr>
+            <tr><td>Chát</td><td>Xuống hai chân, làm se</td><td>Lá ổi, sung, chuối xanh, vỏ măng cụt</td><td>Chiều, tối; 3 đến 4 lần mỗi tuần</td></tr>
+            <tr><td>Đắng</td><td>Ra da, cơ bắp, làm mát nội tạng</td><td>Rau má, khổ qua, bồ công anh, rau xanh tươi</td><td>Sáng, trưa. Người hay lạnh tránh ăn tối</td></tr>
+            <tr><td>Cay</td><td>Vào xương, làm ấm</td><td>Gừng, sả, tiêu, quế, tỏi, hành, riềng</td><td>Trưa, tối</td></tr>
+            <tr><td>Ngọt</td><td>Đi khắp người, làm mát</td><td>Trái cây, đường tốt</td><td>Ăn ngọt thì vận động</td></tr>
+            <tr><td>Mặn</td><td>Tuần hoàn, giữ nước, làm ấm</td><td>Muối biển (bớt muối tinh)</td><td>Ra mồ hôi nhiều thì uống nước có chút muối</td></tr>
+          </table>
+          </div>
+          <p>Các vị trị lẫn nhau: dư chua lấy chát cân lại, dư đắng lấy cay, dư ngọt thêm chút muối. Đừng dùng một vị lâu dài, ăn luân phiên trong tuần.</p>
+          <h4>Ngày mát cho đầu, đêm ấm cho xương</h4>
+          <p>Ban ngày đầu óc làm việc nhiều, ăn thanh mát. Buổi tối là lúc cơ thể tạo máu, phục hồi, cần ăn ấm. Bữa tối chỉ có rau luộc, canh rau, trái cây, kèm ly trà đá rồi nằm máy lạnh là "lạnh chồng lạnh". Củ nấu chín ấm hơn rau lá; trái cây là nhóm mát nhất.</p>
+          <p>Không có công thức chung cho mọi người. Ăn theo biểu hiện của cơ thể mình từng lúc: hay lạnh tay chân, tiểu đêm thì nghiêng về ấm; hay nóng trong, nổi mụn thì nghiêng về mát.</p>
+          <p class="nguon">Theo tài liệu dưỡng sinh "Ăn uống cân bằng năng lượng" và phương pháp Dinh dưỡng tái sinh tế bào.</p>
+        </div>
+      </details>
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Tự theo dõi</span>
+          <h3>Chân ấm, đầu mát: thân nhiệt nói gì về sức khỏe</h3>
+          <p>Một chiếc nhiệt kế và một chút để ý mỗi ngày giúp bạn hiểu cơ thể đang nghiêng về lạnh hay nóng.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <p>Người xưa nói "chân ấm đầu mát, bách bệnh lui tan". Tài liệu dưỡng sinh An học đưa ra các mốc tham khảo ở người khỏe:</p>
+          <ul>
+            <li>Trán khoảng 36,5 độ, nách khoảng 37 độ.</li>
+            <li>Lòng bàn chân khoảng 36,5 đến 37 độ.</li>
+            <li>Nước tiểu buổi chiều (4 đến 6 giờ) trong, pha vàng nhạt.</li>
+          </ul>
+          <p>Thân nhiệt dao động theo thời tiết. Thân nhiệt thường thấp, tay chân lạnh thì cơ thể cần thêm chất béo tốt và vị cay ấm, bớt đồ lạnh. Thân nhiệt cao, hay nóng trong, nổi mụn thì ngược lại: bớt béo, thêm đồ mát như rau má.</p>
+          <h4>Mẹo nhỏ buổi tối</h4>
+          <ul>
+            <li>Bữa tối ăn ấm, có gừng, tỏi, quế.</li>
+            <li>Tránh tắm khuya, uống đá, để máy lạnh quá lạnh.</li>
+            <li>Giữ ấm lòng bàn chân khi ngủ.</li>
+          </ul>
+          <p>Những mốc trên để tự theo dõi, không thay cho chẩn đoán y khoa. Sốt cao, lạnh run kéo dài hay dấu hiệu bất thường thì cần đi khám.</p>
+          <p class="nguon">Theo tài liệu "Ăn uống cân bằng năng lượng" và "Dinh dưỡng dưỡng sinh, ăn thuận tự nhiên để tế bào tái sinh".</p>
+        </div>
+      </details>
+
+      <details class="bai">
+        <summary>
+          <span class="loai">Góc nhìn</span>
+          <h3>Cây y học 7 nhánh: chọn cái phù hợp, không cãi đúng sai</h3>
+          <p>Mỗi nền y học có chỗ mạnh riêng. Người khôn ngoan biết lúc nào cần nhánh nào.</p>
+          <span class="doc">Đọc tiếp</span>
+        </summary>
+        <div class="noi-dung">
+          <p>Lương y Nguyễn Ngọc Sáng ví y học như một cái cây có 7 nhánh: y học dân gian, y học cổ truyền, y học hiện đại, y học dinh dưỡng, y học tâm linh, y học niềm tin và y học bí truyền.</p>
+          <p>Nhánh sau ra đời để bổ sung cho thiếu sót của nhánh trước, không phải để phủ nhận. Vì vậy câu hỏi đúng không phải "phương pháp nào đúng", mà là "phương pháp nào phù hợp với mình lúc này".</p>
+          <ul>
+            <li><b>Cấp cứu</b> (gãy xương, viêm ruột thừa, cầm máu, đột quỵ): y học hiện đại là lựa chọn phù hợp, đi viện ngay.</li>
+            <li><b>Bệnh mạn tính, phòng bệnh, phục hồi:</b> y học dinh dưỡng và lối sống là nền móng lâu dài, đi cùng các nhánh khác.</li>
+          </ul>
+          <p>Y học dinh dưỡng không nhằm chữa bệnh. Nó nuôi cơ thể đủ đầy để cơ thể tự làm tốt việc của mình.</p>
+          <p class="nguon">Theo bài giảng "Kiến thức cần biết về cây y học" (phần 1 và 2) của Lương y Nguyễn Ngọc Sáng.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- THẢO DƯỢC AMHAPY -->
+<section id="thao-duoc">
+  <div class="wrap">
+    <span class="nhan">Thảo dược Việt</span>
+    <h2>AmHapy: thảo mộc từ đất mẹ, nam dược cho người Việt</h2>
+    <p class="dan">AmHapy chọn nguồn thảo dược quý sẵn có tại Việt Nam, tái bản những công thức cổ truyền trong dân gian thành hệ sản phẩm từ thảo mộc tự nhiên, để đưa thực phẩm xanh từ đất mẹ đến gần hơn với bàn ăn mỗi gia đình. Tinh thần ấy gắn với lời dạy của danh y Tuệ Tĩnh: "Nam dược trị Nam nhân".</p>
+
+    <div class="cam-ket">
+      <div><b>Hơn 20 năm sản xuất</b>Thương hiệu thành lập năm 2004 (Công ty TNHH Phát triển Công nghệ Châu Âu H.Y), nhà máy theo tiêu chuẩn quản lý chất lượng ISO 22000.</div>
+      <div><b>Đăng ký với FDA Hoa Kỳ</b>Nhà máy đã đăng ký cơ sở sản xuất thực phẩm với Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ, mã số 19440291342.</div>
+      <div><b>Nhân, Tâm, Trí, Tín</b>Sứ mệnh "Kiến tạo tương lai, nâng tầm người Việt": đồng hành cùng mỗi gia đình chủ động bảo vệ sức khỏe.</div>
+    </div>
+
+    <div class="nhom-sp">
+      <h3>Nhóm Thanh lọc <small>DETOX · hỗ trợ đào thải, làm sạch từ bên trong</small></h3>
+      <div class="sp-luoi">
+        <div class="sp"><img src="anh/ampure.jpg" alt="Trà thảo mộc Thanh lọc AmPure" loading="lazy"><div><b>AmPure</b><i>Trà thảo mộc Thanh lọc</i><p>Kế sữa, khúng khéng, cát căn, bồ công anh, kỷ tử. Hỗ trợ bảo vệ tế bào gan, thanh nhiệt, tăng đào thải độc tố.</p></div></div>
+        <div class="sp"><img src="anh/hongkhang.jpg" alt="Thực phẩm bổ sung Hồng khang AmHapy" loading="lazy"><div><b>Hồng khang</b><i>Gạo men đỏ, dưỡng mạch</i><p>Gạo men đỏ, natto, táo gai, hoàng kỳ, hoa hòe, hoa tam thất. Hỗ trợ kiểm soát mỡ máu, lưu thông khí huyết.</p></div></div>
+        <div class="sp"><img src="anh/yobotee.jpg" alt="Trà thảo mộc túi lọc Yobotee" loading="lazy"><div><b>Yobotee</b><i>Trà thảo mộc túi lọc</i><p>Phan tả diệp, vỏ cây hắc mai, gừng, hoa cúc La Mã. Hỗ trợ nhuận tràng, giảm đầy hơi.</p></div></div>
+        <div class="sp"><img src="anh/yooslim.jpg" alt="Trà thảo mộc Dáng ngọc hoàn YooSlim" loading="lazy"><div><b>YooSlim</b><i>Trà Dáng ngọc hoàn</i><p>Quả bứa, lá sen, lúa mạch, cải xoăn, dâu tằm. Hỗ trợ chuyển hóa chất béo, kiểm soát thèm ăn, giữ vóc dáng.</p></div></div>
+      </div>
+    </div>
+
+    <div class="nhom-sp">
+      <h3>Nhóm Năng lượng <small>ENERGY · bồi bổ, nạp năng lượng sạch</small></h3>
+      <div class="sp-luoi">
+        <div class="sp"><img src="anh/amhealthy.jpg" alt="Trà thảo mộc Vượng khí AmHealthy" loading="lazy"><div><b>AmHealthy</b><i>Trà thảo mộc Vượng khí</i><p>Táo đỏ, kỷ tử, đậu đỏ, lạc đỏ, bí đỏ. Bồi bổ, nạp năng lượng cho người có nhịp sống năng động.</p></div></div>
+        <div class="sp"><img src="anh/ambraney.jpg" alt="Thực phẩm bổ sung Thiên sâm AmBraney" loading="lazy"><div><b>AmBraney</b><i>Thiên sâm</i><p>Thiên ma, phục linh, nhân sâm, hoa kim ngân. Hỗ trợ tuần hoàn não, tập trung, thư giãn tinh thần.</p></div></div>
+        <div class="sp"><img src="anh/whey.jpg" alt="Sữa hạt bổ sung Whey Protein Isolate" loading="lazy"><div><b>Sữa hạt Whey Protein</b><i>Dinh dưỡng tinh khiết</i><p>Hạt sen, đậu xanh, đậu đỏ, gạo lứt, điều, macca, Whey Protein Isolate. Bổ sung đạm, hỗ trợ phục hồi thể lực.</p></div></div>
+        <div class="sp"><img src="anh/spirulina.jpg" alt="Sữa hạt bổ sung Tảo Spirulina" loading="lazy"><div><b>Sữa hạt Tảo Spirulina</b><i>Dinh dưỡng tinh khiết</i><p>Yến mạch, các loại đậu, gạo lứt, điều, macca, tảo Spirulina. Bổ sung đạm thực vật, hỗ trợ đề kháng.</p></div></div>
+      </div>
+    </div>
+
+    <div class="nhom-sp">
+      <h3>Nhóm Cân bằng <small>BALANCE · giữ thế quân bình cho cơ thể</small></h3>
+      <div class="sp-luoi">
+        <div class="sp"><img src="anh/ambalance.jpg" alt="TPBS Kiềm AmBalance" loading="lazy"><div><b>AmBalance</b><i>Kiềm sinh học</i><p>Khoáng kiềm, magie, kali, kẽm, vitamin nhóm B, nhân sâm, hoa cúc, lá sen. Hỗ trợ cân bằng axit, kiềm.</p></div></div>
+        <div class="sp"><img src="anh/ambreath.jpg" alt="Thực phẩm bổ sung Kim ngân AmBreath" loading="lazy"><div><b>AmBreath</b><i>Kim ngân</i><p>Kim ngân hoa, bồ công anh, cát cánh, la hán, bách hợp. Hỗ trợ thông thoáng đường thở, dịu cổ họng.</p></div></div>
+        <div class="sp"><img src="anh/amflex.jpg" alt="Trà thảo mộc Vận khang AmFlex" loading="lazy"><div><b>AmFlex</b><i>Trà thảo mộc Vận khang</i><p>Hạt lanh, khoai mỡ, gừng khô, cam thảo, kỷ tử. Bổ sung dưỡng chất, hỗ trợ cảm giác dễ chịu khi vận động hằng ngày.</p></div></div>
+        <div class="sp"><img src="anh/youngtee.jpg" alt="Thực phẩm bổ sung Collagen YoungTee" loading="lazy"><div><b>YoungTee</b><i>Collagen</i><p>Collagen peptide cá, elastin, nam việt quất, hyaluronate. Hỗ trợ độ săn chắc, đàn hồi của da.</p></div></div>
+      </div>
+    </div>
+
+    <div class="luu-y">An không chọn sản phẩm theo tên bệnh. An phối hợp theo thể trạng và kết quả đo của từng người, theo nguyên tắc phối hợp nhiều vị trợ nhau mà Lương y Nguyễn Ngọc Sáng hướng dẫn, và luôn đi kèm điều chỉnh ăn uống, sinh hoạt.<br><b>Lưu ý:</b> sản phẩm AmHapy là thực phẩm bổ sung, trà thảo mộc. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Phụ nữ mang thai, cho con bú, trẻ nhỏ và người đang điều trị bệnh nên hỏi ý kiến chuyên gia y tế trước khi dùng.</div>
+  </div>
+</section>
+
+<!-- LỘ TRÌNH ĐỒNG HÀNH -->
+<section class="nen-kem" id="lo-trinh">
+  <div class="wrap giua">
+    <span class="nhan">Cách An đồng hành</span>
+    <h2>Hiểu cơ thể mình, rồi mới chọn cách chăm</h2>
+    <p class="dan">Mỗi người một thể trạng, nên không có một gói chung cho tất cả. An đi cùng bạn qua bốn bước.</p>
+  </div>
+  <div class="wrap">
+    <div class="lo-trinh">
+      <div class="buoc"><h3>Đo và lắng nghe</h3><p>Đo 36 chỉ số sinh học và soi vi mạch máu, kết hợp hỏi về ăn uống, giấc ngủ, cảm xúc. Kết quả giúp thấy sớm xu hướng, không thay cho xét nghiệm y khoa.</p></div>
+      <div class="buoc"><h3>Dưỡng sinh</h3><p>Cùng bạn chỉnh bữa ăn, giờ ngủ, cách vận động, cách thở. Bắt đầu từ một hai thói quen nhỏ, dễ giữ.</p></div>
+      <div class="buoc"><h3>Thảo dược trợ dưỡng</h3><p>Khi cần, phối hợp thảo dược AmHapy hỗ trợ thải độc và phục hồi tế bào, theo đúng liều, đúng giờ, đều đặn.</p></div>
+      <div class="buoc"><h3>Đo lại, điều chỉnh</h3><p>Đo lại chỉ số khoảng mỗi 2 tháng để cùng nhìn thay đổi thật, rồi điều chỉnh tiếp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- VỀ AN -->
+<section id="ve-an">
+  <div class="wrap ve-an">
+    <div>
+      <img class="chan-dung" src="anh/an-ceo-web.jpg" alt="Trần Thị Thúy An" loading="lazy">
+      <div class="chung-chi">
+        <figure><img src="anh/cc-dinh-duong-web.jpg" alt="Chứng chỉ Tư vấn Dinh dưỡng" loading="lazy"><figcaption>Chứng chỉ Tư vấn Dinh dưỡng, xếp loại Giỏi (2023)</figcaption></figure>
+        <figure><img src="anh/cc-suc-khoe-web.jpg" alt="Chứng chỉ Tư vấn Sức khỏe" loading="lazy"><figcaption>Chứng chỉ Tư vấn Sức khỏe, xếp loại Giỏi (2023)</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <span class="nhan">Người đồng hành</span>
+      <h2>Trần Thị Thúy An, một đời gieo chữ An</h2>
+      <p>"Tôi chọn dành cả cuộc đời mình để gieo chữ An, thông qua sức khỏe, trí tuệ và sự tử tế."</p>
+      <p>An lớn lên ở Bến Tre trong một gia đình bình dị. Bài học tử tế đầu tiên An nhận từ mẹ, người làm bánh quê nhất định không dùng hàn the: "Làm bánh bán cho người ta ăn để sống, chứ không phải bán cho người ta ăn để chết." Câu nói ấy theo An vào nghề chăm sóc sức khỏe hôm nay.</p>
+      <p>An đến với dinh dưỡng phục hồi từ chính gia đình mình: những năm cùng con trai vượt qua hen suyễn, và hành trình hỗ trợ cha cải thiện sức khỏe. Từ đó An học bài bản, lấy hai chứng chỉ Tư vấn Dinh dưỡng và Tư vấn Sức khỏe (Viện Đào tạo Nhân lực và Hợp tác Quốc tế, 2023), rồi theo học Y học tái sinh với Lương y Nguyễn Ngọc Sáng.</p>
+      <p>An biết rõ vai trò của mình: An là người tư vấn chăm sóc sức khỏe chủ động, không phải bác sĩ điều trị. An không muốn được nhớ như người bán sản phẩm hay người chữa bệnh, mà như một người tử tế, mang lại bình an, hiểu nghề chăm sóc sức khỏe.</p>
+      <p>Hiện An là Giám đốc toàn quốc hệ thống AmHapy, đồng hành cùng khách hàng và đội ngũ đối tác; đặc biệt quan tâm chăm sóc phụ nữ tuổi chuyển giao, vì phụ nữ bình an là cái nôi của gia đình bình an.</p>
+      <div class="nen-tang">
+        <div><b>Y học tái sinh</b>Học từ Lương y Nguyễn Ngọc Sáng: cây y học 7 nhánh, đánh thức vị thần y, kiềng ba chân.</div>
+        <div><b>Dinh dưỡng tái sinh tế bào</b>Ăn thuận tự nhiên, đủ 4 nhóm năng lượng, ăn theo đồng hồ sinh học.</div>
+        <div><b>Dưỡng sinh Đông phương</b>Âm dương, sinh hoạt theo nhịp ngày đêm, bốn mùa (trung tâm Cánh Sen Hồng).</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="thay">
+      <img class="anh-thay" src="anh/thay-sang.jpg" alt="Lương y Nguyễn Ngọc Sáng" loading="lazy">
+      <div>
+        <span class="nhan">Cố vấn chuyên môn</span>
+        <h2 style="font-size:1.7rem">Lương y Nguyễn Ngọc Sáng</h2>
+        <p>Cố vấn chuyên môn của công ty AmHapy, người đứng sau nghiên cứu ứng dụng sản phẩm AmHapy và hệ thống bài giảng Y học tái sinh. An được Thầy nhận làm học trò và theo học Y học tái sinh từ các buổi chia sẻ của Thầy.</p>
+        <ul>
+          <li>Hơn 34 năm kinh nghiệm nghề Đông y</li>
+          <li>Hơn 15 năm nghiên cứu chuyên sâu về các sản phẩm bảo vệ sức khỏe</li>
+          <li>Tác giả các khung kiến thức: Cây y học 7 nhánh, Đánh thức vị thần y trong cơ thể, Quy luật Kiềng ba chân</li>
+        </ul>
+        <p style="margin-top:.9rem;font-family:Lora,serif;font-style:italic;color:var(--xanh-dam)">"Muốn có bàn tay phục dược thì trước hết phải có trái tim phục dược."</p>
+        <p style="font-size:.85rem;color:var(--chu-nhat)">Lời Thầy dạy, An mang theo trong suốt nghề chăm sóc sức khỏe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HỢP TÁC -->
+<section class="hop-tac" id="hop-tac">
+  <div class="wrap">
+    <span class="nhan">Hợp tác</span>
+    <h2>Cùng nhau mang giải pháp sức khỏe chủ động đến nhiều người hơn</h2>
+    <p class="dan">An tìm những cơ sở, công ty cùng tâm: muốn khách hàng, học viên, nhân viên của mình khỏe hơn từ gốc, và muốn có thêm giải pháp giá trị thật để phục vụ họ. An không xây hợp tác quanh một sản phẩm, mà quanh giải pháp chăm sóc sức khỏe chủ động: dinh dưỡng, lối sống, vận động, cảm xúc, và thảo dược khi cần.</p>
+
+    <div class="doi-tac">
+      <div class="dt">
+        <h3>Spa, dưỡng sinh, vật lý trị liệu</h3>
+        <ul>
+          <li>Thêm dịch vụ đo 36 chỉ số, soi vi mạch máu cho khách</li>
+          <li>Thêm giải pháp trợ dưỡng từ bên trong, đi cùng liệu trình bên ngoài</li>
+          <li>Tăng nguồn thu và giá trị phục vụ của cơ sở</li>
+          <li>Khách quay lại vì được theo dõi chỉ số định kỳ</li>
+        </ul>
+      </div>
+      <div class="dt">
+        <h3>Công ty giáo dục, trung tâm, trường học</h3>
+        <ul>
+          <li>Ngày chăm sóc sức khỏe cho học viên, phụ huynh, nhân viên</li>
+          <li>Buổi chia sẻ khoảng 45 phút: tự chăm sóc sức khỏe thuận tự nhiên</li>
+          <li>Tài liệu dễ hiểu, dễ làm theo tại nhà</li>
+          <li>Thêm một giá trị chăm sóc cho cộng đồng của trung tâm</li>
+        </ul>
+      </div>
+      <div class="dt">
+        <h3>Doanh nghiệp và cộng đồng</h3>
+        <ul>
+          <li>Ngày sức khỏe doanh nghiệp cho nhân viên</li>
+          <li>Câu lạc bộ phụ nữ, hội người cao tuổi, câu lạc bộ dưỡng sinh</li>
+          <li>Chuyên gia thể hình, yoga, dinh dưỡng muốn thêm giải pháp cho khách</li>
+          <li>Nhân viên được quan tâm, gắn kết hơn</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cach-lam">
+      <div><span>BƯỚC 1</span><b>Gặp gỡ, hiểu nhau</b>Nghe nhu cầu của cơ sở, thống nhất giá trị và cách làm.</div>
+      <div><span>BƯỚC 2</span><b>Ngày chăm sóc sức khỏe</b>Tổ chức thí điểm: đo chỉ số, chia sẻ kiến thức, tư vấn riêng.</div>
+      <div><span>BƯỚC 3</span><b>Đồng hành 90 ngày</b>Chăm sóc, theo dõi người tham gia theo lộ trình rõ ràng.</div>
+      <div><span>BƯỚC 4</span><b>Chuẩn hóa, đào tạo</b>Chuyển giao quy trình, đào tạo nhân sự cơ sở để tự vận hành.</div>
+    </div>
+
+    <div class="nguyen-tac">
+      <h3 style="font-size:1.1rem;margin-bottom:.5rem">Nguyên tắc An giữ trong mọi hợp tác</h3>
+      <ul>
+        <li>Không ép mua, không biến buổi kiểm tra sức khỏe thành buổi bán hàng</li>
+        <li>Người được đo ký phiếu đồng ý; kết quả đo không thay chẩn đoán y khoa</li>
+        <li>Dữ liệu sức khỏe của mỗi người được giữ riêng tư</li>
+        <li>Không hứa chữa khỏi bệnh, không nói quá về sản phẩm</li>
+        <li>Chỉ giới thiệu thảo dược khi người tham gia muốn tìm hiểu</li>
+        <li>Thấy dấu hiệu nguy cấp thì khuyên đi khám ngay</li>
+      </ul>
+    </div>
+    <p style="margin-top:26px"><a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Hẹn An trao đổi hợp tác</a></p>
+  </div>
+</section>
+
+<!-- HỎI ĐÁP -->
+<section id="hoi-dap">
+  <div class="wrap">
+    <div class="giua"><span class="nhan">Hỏi đáp</span><h2>Những điều mọi người hay hỏi An</h2></div>
+    <div class="hoi-dap">
+      <details><summary>Tôi chưa có bệnh, có cần quan tâm không?</summary><p>Rất cần. Nhiều rối loạn hình thành âm thầm nhiều năm trước khi thành bệnh. Đo chỉ số định kỳ và giữ lối sống lành mạnh từ sớm là cách phòng bệnh nhẹ nhàng và ít tốn kém nhất.</p></details>
+      <details><summary>Đo 36 chỉ số có thay được xét nghiệm ở bệnh viện không?</summary><p>Không. Máy đo 36 chỉ số và soi vi mạch máu giúp nhìn sớm xu hướng để điều chỉnh lối sống. Khi cần chẩn đoán bệnh, bạn vẫn cần xét nghiệm và khám tại cơ sở y tế.</p></details>
+      <details><summary>Tôi đang uống thuốc điều trị, có dùng thảo dược được không?</summary><p>Không tự ý ngưng thuốc bác sĩ đã kê. Bạn cho An biết đầy đủ tình trạng và thuốc đang dùng; An sẽ cân nhắc kỹ và khuyên bạn trao đổi thêm với bác sĩ điều trị trước khi dùng thêm bất cứ sản phẩm nào.</p></details>
+      <details><summary>Bao lâu thì thấy thay đổi?</summary><p>Mỗi cơ thể khác nhau, An không hứa một mốc chung. Điều An làm được là cùng bạn đo lại chỉ số khoảng mỗi 2 tháng để thấy thay đổi thật, và điều chỉnh tiếp theo kết quả.</p></details>
+      <details><summary>Cơ sở của tôi nhỏ, có hợp tác được không?</summary><p>Được. An bắt đầu bằng một buổi chăm sóc sức khỏe thí điểm, cùng đánh giá rồi mới tính bước tiếp theo, không ràng buộc ngay từ đầu.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="loi-moi">
+      <span class="nhan">Bắt đầu từ hôm nay</span>
+      <h2>Hiểu cơ thể mình, cùng nhau sống khỏe và bình an</h2>
+      <p class="dan" style="margin:0 auto">Tại TP.HCM, An kiểm tra sức khỏe miễn phí bằng máy đo 36 chỉ số sinh học và máy soi vi mạch máu. Nhắn An để hẹn lịch.</p>
+      <div class="cac-nut">
+        <a class="nut" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn Zalo 0357 258 149</a>
+        <a class="nut vien" href="#hop-tac">Tìm hiểu hợp tác</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap chan">
+    <div>
+      <img src="anh/logo-amhapy-ngang.png" alt="AmHapy">
+      <p><b>An Happy · Trần Thị Thúy An</b><br>Chuyên viên chăm sóc sức khỏe chủ động bằng Y học tái sinh và thảo dược thiên nhiên.<br>Zalo: 0357 258 149</p>
+    </div>
+    <div style="max-width:520px">
+      <p>Trang chia sẻ kiến thức của đối tác AmHapy, không phải trang chính thức của Công ty Cổ phần AmHapy Việt Nam. Thông tin sản phẩm theo website amhapy.com.</p>
+      <p style="margin-top:8px">Nội dung trên trang mang tính chia sẻ kiến thức dưỡng sinh và dinh dưỡng, không thay thế chẩn đoán và điều trị y khoa. Sản phẩm AmHapy là thực phẩm bổ sung, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="nut zalo-noi" href="https://zalo.me/0357258149" target="_blank" rel="noopener">Nhắn An</a>
+
+</body>
+</html>
