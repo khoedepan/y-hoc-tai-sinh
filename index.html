@@ -186,7 +186,13 @@ th{background:var(--la);color:var(--xanh-dam);font-weight:600}
 .hop-tac .wrap>.nhan,.hop-tac .wrap>h2,.hop-tac .wrap>.dan{text-align:center;margin-left:auto;margin-right:auto}
 .hop-tac .wrap>.nhan{display:block}
 .hop-tac .wrap>h2{font-size:clamp(1.6rem,3vw,2.05rem)}
-.doi-tac{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.co-so{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:34px}
+.cs{flex:0 1 calc((100% - 64px)/5);background:rgba(255,255,255,.07);border:1px solid rgba(233,194,127,.55);border-radius:var(--bo);overflow:hidden}
+.cs img{display:block;width:100%;aspect-ratio:5/6;object-fit:cover;object-position:top}
+.cs>div{padding:14px 14px 18px}
+.cs h3{font-size:1.06rem;text-align:center;color:#E9C27F!important;margin-bottom:.5rem;white-space:nowrap}
+.cs p{font-size:.92rem;line-height:1.5}.cs p+p{margin-top:.5rem}.cs p b{color:#fff}
+.doi-tac{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
 .dt{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:var(--bo);padding:24px}
 .dt ul{margin:.5rem 0 0 1.1rem;font-size:.94rem}.dt li{margin:.3rem 0}
 .cach-lam{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
@@ -236,6 +242,7 @@ details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45re
 .dt h3 i{font-style:normal;font-size:1.5rem}
 
 @media (max-width:960px){
+  .cs{flex-basis:calc((100% - 32px)/3)}
   .dau nav{display:none}
   .hero .luoi,.ve-an{grid-template-columns:1fr}
   .hero{padding-top:28px}
@@ -255,6 +262,7 @@ details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45re
   .chung-chi{max-width:560px;margin-left:auto;margin-right:auto}
 }
 @media (max-width:640px){
+  .cs{flex:1 1 100%;display:flex}.cs img{width:38%;aspect-ratio:auto;object-position:center top}.cs>div{flex:1}.cs h3{text-align:left}
   section{padding:52px 0}
   .hai,.bai-luoi,.lo-trinh,.cach-lam,.kieng,.dau-hieu{grid-template-columns:1fr}
   .bon{grid-template-columns:1fr 1fr;gap:12px}
@@ -719,15 +727,15 @@ details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45re
     <h2>Cùng nhau mang giải pháp sức khỏe chủ động đến nhiều người hơn</h2>
     <p class="dan"><span class="cau-rieng">An tìm những cơ sở cùng tâm, muốn khách hàng, học viên, nhân viên của mình khỏe hơn từ gốc.</span><span class="cau-rieng">Hợp tác quanh giải pháp chăm sóc sức khỏe, không quanh một sản phẩm.</span></p>
 
+    <div class="co-so">
+      <div class="cs"><img src="anh/cs-nha-thuoc.jpg" alt="Chủ nhà thuốc" loading="lazy"><div><h3>Chủ nhà thuốc</h3><p><b>Đang cần:</b> thời gian chăm sóc và nhắc lịch khách cũ.</p><p><b>Cùng An:</b> lịch hỏi thăm khách theo từng mốc trong 30 ngày.</p></div></div>
+      <div class="cs"><img src="anh/cs-spa.jpg" alt="Chủ spa, dưỡng sinh" loading="lazy"><div><h3>Spa, dưỡng sinh</h3><p><b>Đang cần:</b> khách mới, tư vấn liệu trình vững hơn.</p><p><b>Cùng An:</b> thêm dịch vụ đo 36 chỉ số, trợ dưỡng từ bên trong.</p></div></div>
+      <div class="cs"><img src="anh/cs-yhct.jpg" alt="Phòng khám y học cổ truyền" loading="lazy"><div><h3>Phòng khám YHCT</h3><p><b>Đang cần:</b> lan tỏa uy tín, theo dõi hành trình khách.</p><p><b>Cùng An:</b> buổi chia sẻ dưỡng sinh, theo dõi bằng chỉ số định kỳ.</p></div></div>
+      <div class="cs"><img src="anh/cs-cssk.jpg" alt="Cơ sở chăm sóc sức khỏe" loading="lazy"><div><h3>Cơ sở CSSK</h3><p><b>Đang cần:</b> ứng dụng công nghệ mà không rành kỹ thuật.</p><p><b>Cùng An:</b> quy trình đo, ghi và theo dõi chỉ số dễ làm.</p></div></div>
+      <div class="cs"><img src="anh/cs-online.jpg" alt="Người kinh doanh online" loading="lazy"><div><h3>Kinh doanh online</h3><p><b>Đang cần:</b> bớt việc lặp lại, có thêm thời gian.</p><p><b>Cùng An:</b> kiến thức nền và quy trình chăm sóc khách rõ ràng.</p></div></div>
+    </div>
+
     <div class="doi-tac">
-      <div class="dt">
-        <h3><i>💆‍♀️</i>Spa, dưỡng sinh, vật lý trị liệu</h3>
-        <ul>
-          <li>Thêm dịch vụ đo 36 chỉ số, soi vi mạch máu</li>
-          <li>Trợ dưỡng bên trong, đi cùng liệu trình bên ngoài</li>
-          <li>Tăng nguồn thu, khách quay lại đo định kỳ</li>
-        </ul>
-      </div>
       <div class="dt">
         <h3><i>🏫</i>Giáo dục, trung tâm, trường học</h3>
         <ul>
