@@ -415,7 +415,7 @@ footer{padding:24px 0 80px}
 .gia-tri p,.chu-an p,.tru ul,.buoc p{flex:0 0 100%}
 .cs{flex-basis:calc((100% - 48px)/5)}
 .hop-tac .wrap>h1,.hop-tac .wrap>h2{font-size:clamp(1.4rem,2.5vw,1.75rem);max-width:none}
-@media (min-width:961px){.hop-tac .wrap>h1,.hop-tac .wrap>h2{white-space:nowrap}}
+@media (min-width:961px){.hop-tac .wrap>h1,.hop-tac .wrap>h2{white-space:nowrap;font-size:1.72rem!important;text-align:center}}
 .hop-tac p:has(>.nut),.hop-tac div:has(>.nut){text-align:center}
 .chung-chi{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .chung-chi figure{padding:5px}
