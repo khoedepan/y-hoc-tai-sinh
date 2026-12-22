@@ -22,6 +22,17 @@ section{padding:70px 0}
 h1,h2,h3,h4,blockquote,cite,summary,.dan,.theo-doi,.khung,.cau,.nhan,figcaption,.ghi,.luu-y,.sp b,.sp i,.icon-buoc span,.dau-hieu p{text-wrap:balance}
 p,li,td{text-wrap:pretty}
 .cau-rieng{display:block}
+.bang-hong{background:#F2DCDD;border-top:1px solid var(--hong-vien)}
+.bang-hong .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 28px;padding-top:10px;padding-bottom:10px}
+.bang-hong .cau{font-size:clamp(1rem,2.5vw,1.75rem);line-height:1.3;color:var(--xanh-dam);white-space:nowrap}
+.bang-hong .lien-he{text-align:center;line-height:1.3;white-space:nowrap}
+.bang-hong .lien-he a{text-decoration:none;color:var(--hong);font-weight:700;font-size:1.15rem;display:block;line-height:1.25}
+.bang-hong .lien-he small{font-size:.8rem;color:var(--chu-nhat)}
+@media (max-width:900px){
+  .bang-hong .wrap{flex-wrap:wrap;justify-content:space-evenly}
+  .bang-hong .cau{flex:0 0 100%;text-align:center;font-size:min(1.6rem,4.7vw)}
+  .bang-hong .lien-he small{font-size:min(.8rem,2.9vw)}
+}
 @media (min-width:961px){.trich blockquote .cau-rieng{white-space:nowrap}}
 
 /* biểu tượng tròn */
@@ -59,12 +70,6 @@ header{position:sticky;top:0;z-index:50;background:rgba(253,248,245,.94);backdro
 .icon-buoc div{display:flex;flex-direction:column;align-items:center;gap:8px}
 .icon-buoc span{font-size:.86rem;line-height:1.35;color:var(--chu)}
 .hero .cac-nut{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.bang-hong{background:#F2DCDD;border-top:1px solid var(--hong-vien)}
-.bang-hong .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px}
-.bang-hong .cau{font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--xanh-dam)}
-.bang-hong .lien-he{text-align:center;border-left:1px solid var(--hong-vien)}
-.bang-hong .lien-he a{text-decoration:none;color:var(--hong);font-weight:700;font-size:1.35rem;display:block;line-height:1.3}
-.bang-hong .lien-he small{font-size:.82rem;color:var(--chu-nhat)}
 
 /* dấu hiệu */
 .dau-hieu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
@@ -237,9 +242,6 @@ details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45re
   .hero .chu{padding-bottom:10px;order:1}
   .hero .anh{order:2}
   .hero .anh img{max-width:380px}
-  .bang-hong .wrap{grid-template-columns:1fr 1fr;text-align:center}
-  .bang-hong .cau{grid-column:1/-1}
-  .bang-hong .lien-he:first-of-type{border-left:0}
   .bon,.lo-trinh,.cach-lam,.nhip{grid-template-columns:1fr 1fr}
   .sp-luoi{grid-template-columns:1fr 1fr}
   .dau-hieu{grid-template-columns:1fr 1fr}
@@ -271,8 +273,6 @@ details.bai summary .dong-dau .tron-icon{width:52px;height:52px;font-size:1.45re
   .nhom-sp h3 small{display:block;font-size:.82rem}
   .chung-chi{grid-template-columns:1fr 1fr}
   .chung-chi figure:last-child{grid-column:1/-1}
-  .bang-hong .wrap{grid-template-columns:1fr}
-  .bang-hong .lien-he{border-left:0}
   .anh-bang span{font-size:.82rem;left:12px;bottom:12px}
 }
 
