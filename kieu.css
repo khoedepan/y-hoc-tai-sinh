@@ -332,17 +332,3 @@ footer .wrap,footer .wrap>*{margin-left:auto;margin-right:auto}
 footer p,footer div{max-width:900px}
 footer img{margin:0 auto}
 .hop-tac .wrap>.nut{display:table;margin-left:auto;margin-right:auto}
-/* logo hoa sen */
-.dau img{height:56px;width:auto;border-radius:0}
-footer img{height:120px;width:auto;max-width:100%;border-radius:0;object-fit:contain}
-@media (max-width:640px){.dau img{height:48px}footer img{height:92px}}
-.wrap.dau{max-width:1300px;height:70px}
-.dau nav a,.dau .nut{white-space:nowrap}
-.dau>a:first-child{flex:none;line-height:0}
-@media (max-width:1180px){
-  .dau{position:relative}
-  .dau nav{display:none}
-  .mo-menu{display:block;margin-left:auto}
-  .dau nav.mo{display:flex;flex-direction:column;gap:0;position:absolute;top:70px;left:0;right:0;background:var(--nen);border-bottom:1px solid var(--vien);box-shadow:0 14px 26px rgba(0,0,0,.1);padding:6px 20px 14px;font-size:1.05rem}
-  .dau nav.mo a{padding:13px 4px;border-bottom:1px dashed var(--vien)}
-}
